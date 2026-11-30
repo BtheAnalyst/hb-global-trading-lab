@@ -1,5 +1,5 @@
 {
- "date": "2026-11-27",
+ "date": "2026-11-30",
  "account": "FOUNDER",
  "label": "PAPER TRADING (FOUNDER account) - simulated, not real money",
  "mode": "paper",
@@ -7,8 +7,8 @@
   "ORB15_V1"
  ],
  "scanned": 173,
- "eligible": 123,
- "signals": 4,
+ "eligible": 122,
+ "signals": 2,
  "trades": [],
  "realized_pnl": 0,
  "settled_cash": 99.7858,
@@ -27,24 +27,39 @@
    "detail": [
     {
      "setup": "PULLBACK_VWAP_V1",
-     "symbol": "AG",
-     "m": 84,
-     "entry": 11.9569,
-     "exit": 12.0508,
-     "risk": 0.0469,
+     "symbol": "AFRM",
+     "m": 127,
+     "entry": 62.2922,
+     "exit": 62.6567,
+     "risk": 0.1822,
      "R": 2.0,
      "how": "target",
-     "mins": 29,
-     "rvol": 1.5163918516721993,
-     "stop": 11.91,
-     "exit_m": 113
+     "mins": 38,
+     "rvol": 1.749845418033403,
+     "stop": 62.11,
+     "exit_m": 165
     }
    ]
   },
   "MOMO_CONT_V1": {
-   "trades": 0,
-   "R": 0,
-   "detail": []
+   "trades": 1,
+   "R": -0.832,
+   "detail": [
+    {
+     "setup": "MOMO_CONT_V1",
+     "symbol": "CDE",
+     "m": 36,
+     "entry": 12.8228,
+     "exit": 12.6873,
+     "risk": 0.1628,
+     "R": -0.8323,
+     "how": "closed below VWAP",
+     "mins": 22,
+     "rvol": 1.6756405380723167,
+     "stop": 12.66,
+     "exit_m": 58
+    }
+   ]
   },
   "GAPGO_PB_V1": {
    "trades": 0,
@@ -53,16 +68,14 @@
   }
  },
  "rejections": {
-  "ORB15_V1: opening range incomplete": 79,
-  "ORB15_V1: relative volume # below #": 52,
-  "ORB15_V1: opening range # outside ##": 11,
-  "PULLBACK_VWAP_V1: relative volume # below #": 79,
-  "MOMO_CONT_V1: relative volume # below #": 114,
-  "ORB15_V1: breakout bar volume not confirmed": 1,
-  "MOMO_CONT_V1: breakout bar closed weak": 1,
-  "MOMO_CONT_V1: continuation breakout volume not confirmed": 15,
-  "PULLBACK_VWAP_V1: stop too tight": 4,
-  "MOMO_CONT_V1: stop too tight": 1
+  "GAPGO_PB_V1: relative volume # below #": 2,
+  "ORB15_V1: opening range incomplete": 121,
+  "ORB15_V1: opening range # outside ##": 17,
+  "ORB15_V1: relative volume # below #": 37,
+  "MOMO_CONT_V1: relative volume # below #": 173,
+  "PULLBACK_VWAP_V1: relative volume # below #": 105,
+  "PULLBACK_VWAP_V1: stop too tight": 1,
+  "MOMO_CONT_V1: continuation breakout volume not confirmed": 1
  },
  "halted": null,
  "kill_switch": false,
