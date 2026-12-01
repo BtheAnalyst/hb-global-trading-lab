@@ -9290,3 +9290,6 @@
 {"t": "2026-12-01T19:18:07+00:00", "date": "2026-12-01", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "NEE", "m": 287, "reason": "relative volume 0.58 below 1.5"}
 {"t": "2026-12-01T19:19:07+00:00", "date": "2026-12-01", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "AEO", "m": 288, "reason": "relative volume 1.06 below 1.5"}
 {"t": "2026-12-01T19:19:07+00:00", "date": "2026-12-01", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CHWY", "m": 288, "reason": "stop too tight (0.08% < 0.25%): noise would stop it out"}
+{"t": "2026-12-01T19:24:07+00:00", "date": "2026-12-01", "event": "shadow_trade", "setup": "PULLBACK_VWAP_V1", "symbol": "SNAP", "m": 285, "entry": 5.8008, "exit": 5.7792, "risk": 0.0158, "R": -1.3663, "how": "stop", "mins": 8, "rvol": 1.700023845792841, "stop": 5.785, "exit_m": 293}
+{"t": "2026-12-01T19:29:07+00:00", "date": "2026-12-01", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "JD", "m": 298, "reason": "relative volume 0.8 below 1.5"}
+{"t": "2026-12-01T19:31:07+00:00", "date": "2026-12-01", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "S", "m": 300, "reason": "relative volume 1.19 below 1.5"}
