@@ -9283,3 +9283,10 @@
 {"t": "2026-12-01T19:01:07+00:00", "date": "2026-12-01", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "NOK", "m": 270, "reason": "relative volume 0.67 below 1.5"}
 {"t": "2026-12-01T19:01:07+00:00", "date": "2026-12-01", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "WMB", "m": 270, "reason": "relative volume 0.47 below 1.5"}
 {"t": "2026-12-01T19:04:07+00:00", "date": "2026-12-01", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "RIVN", "m": 273, "reason": "relative volume 0.84 below 1.5"}
+{"t": "2026-12-01T19:14:07+00:00", "date": "2026-12-01", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "IREN", "m": 283, "reason": "relative volume 0.75 below 1.5"}
+{"t": "2026-12-01T19:14:07+00:00", "date": "2026-12-01", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "RIOT", "m": 283, "reason": "relative volume 0.92 below 1.5"}
+{"t": "2026-12-01T19:16:07+00:00", "date": "2026-12-01", "event": "signal", "setup": "PULLBACK_VWAP_V1", "symbol": "SNAP", "m": 285, "ref": 5.8, "stop": 5.785, "target": 5.83, "rvol": 1.7, "why": "uptrend above VWAP, pullback touched VWAP 5.79, hammer, RVOL 1.7", "conditions": {"vwap": 5.792526092467458, "pattern": "hammer"}, "stale": false}
+{"t": "2026-12-01T19:18:07+00:00", "date": "2026-12-01", "event": "shadow_trade", "setup": "MOMO_CONT_V1", "symbol": "CCL", "m": 79, "entry": 29.7948, "exit": 29.6204, "risk": 0.1448, "R": -1.2048, "how": "stop", "mins": 208, "rvol": 2.0234142688295065, "stop": 29.65, "exit_m": 287}
+{"t": "2026-12-01T19:18:07+00:00", "date": "2026-12-01", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "NEE", "m": 287, "reason": "relative volume 0.58 below 1.5"}
+{"t": "2026-12-01T19:19:07+00:00", "date": "2026-12-01", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "AEO", "m": 288, "reason": "relative volume 1.06 below 1.5"}
+{"t": "2026-12-01T19:19:07+00:00", "date": "2026-12-01", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CHWY", "m": 288, "reason": "stop too tight (0.08% < 0.25%): noise would stop it out"}
