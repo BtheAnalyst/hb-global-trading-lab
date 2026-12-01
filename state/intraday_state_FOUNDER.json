@@ -2,8 +2,13 @@
  "sleeve": {
   "allocated": 100.0,
   "settled": 50.608330060000014,
-  "unsettled": [],
-  "realized": -0.2142399399999756,
+  "unsettled": [
+   [
+    "2026-12-01",
+    49.1209475
+   ]
+  ],
+  "realized": -0.27072243999997775,
   "allocations": [
    {
     "at": "2026-10-29T12:49:35.560750+00:00",
@@ -12,53 +17,24 @@
    }
   ]
  },
- "position": {
-  "cid": "id-2026-12-01-ORB15_V1-GME-1",
-  "symbol": "GME",
-  "setup": "ORB15_V1",
-  "qty": 1.88275,
-  "limit": 26.18,
-  "stop": 25.87,
-  "target": 26.66,
-  "status": "open",
-  "signal_m": 22,
-  "sent_at": "2026-12-01T14:53:06.427841+00:00",
-  "why": "close 26.12 > OR high 26.09, RVOL 2.2, bar vol 15.6x, above VWAP",
-  "conditions": {
-   "or_high": 26.09,
-   "or_low": 25.64,
-   "or_pct": 0.0172,
-   "vwap": 26.00002147715656
-  },
-  "rvol": 2.199696108272374,
-  "quote": [
-   26.1,
-   26.13,
-   0.397581
-  ],
-  "frac": true,
-  "order_id": "32b38711-2bf3-48f1-9a1c-a9288a3f0abd",
-  "entry": 26.12,
-  "filled_at": "2026-12-01T14:54:06.449736+00:00",
-  "stop_cid": "id-2026-12-01-ORB15_V1-GME-1-s"
- },
+ "position": null,
  "day": {
   "date": "2026-12-01",
   "start_equity": 99.7858,
   "entries": 1,
-  "realized": 0.0,
+  "realized": -0.056482500000002135,
   "errors": 0,
   "halted": null,
   "signals": 3,
   "rejections": {
    "ORB15_V1: opening range incomplete": 73,
-   "ORB15_V1: relative volume # below #": 52,
+   "ORB15_V1: relative volume # below #": 53,
    "ORB15_V1: opening range # outside ##": 7,
    "ORB15_V1: breakout bar volume not confirmed": 2,
-   "PULLBACK_VWAP_V1: relative volume # below #": 14,
+   "PULLBACK_VWAP_V1: relative volume # below #": 19,
    "PULLBACK_VWAP_V1: stop too tight": 1,
-   "MOMO_CONT_V1: continuation breakout volume not confirmed": 3,
-   "MOMO_CONT_V1: relative volume # below #": 3
+   "MOMO_CONT_V1: continuation breakout volume not confirmed": 5,
+   "MOMO_CONT_V1: relative volume # below #": 6
   },
   "setup_state": {
    "AA": {
@@ -379,13 +355,15 @@
      "or_sip": [
       14.97,
       14.3
-     ]
+     ],
+     "pb_last": 48
     },
     "MOMO_CONT_V1": {
      "or_sip": [
       14.97,
       14.3
-     ]
+     ],
+     "mc_last": 55
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -697,7 +675,8 @@
      "or_sip": [
       6.985,
       6.61
-     ]
+     ],
+     "mc_last": 55
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -1615,7 +1594,8 @@
      "or_sip": [
       63.5599,
       60.52
-     ]
+     ],
+     "mc_last": 55
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -2068,7 +2048,7 @@
       24.535,
       24.12
      ],
-     "pb_last": 33
+     "pb_last": 44
     },
     "MOMO_CONT_V1": {
      "or_sip": [
@@ -2122,7 +2102,8 @@
      "or_sip": [
       17.31,
       17.005
-     ]
+     ],
+     "orb_broken": true
     },
     "PULLBACK_VWAP_V1": {
      "or_sip": [
@@ -2258,7 +2239,7 @@
       18.24,
       17.58
      ],
-     "mc_last": 31
+     "mc_last": 53
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -2618,7 +2599,8 @@
      "or_sip": [
       20.22,
       19.8
-     ]
+     ],
+     "pb_last": 45
     },
     "MOMO_CONT_V1": {
      "or_sip": [
@@ -2681,7 +2663,7 @@
       59.34,
       58.9
      ],
-     "pb_last": 31
+     "pb_last": 47
     },
     "MOMO_CONT_V1": {
      "or_sip": [
@@ -3267,7 +3249,7 @@
       65.625,
       64.645
      ],
-     "pb_last": 36
+     "pb_last": 47
     },
     "MOMO_CONT_V1": {
      "or_sip": [
@@ -3642,7 +3624,8 @@
      "or_sip": [
       88.39,
       87.33
-     ]
+     ],
+     "mc_last": 37
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -3878,130 +3861,130 @@
    }
   },
   "last_m": {
-   "AA": 43,
-   "AAL": 44,
-   "AEO": 44,
-   "AES": 44,
-   "AFRM": 44,
-   "AG": 44,
-   "AGNC": 44,
-   "ALK": 44,
-   "AMCR": 44,
-   "APA": 44,
-   "APLD": 44,
-   "ASTS": 44,
-   "BAC": 44,
-   "BMY": 44,
-   "BSX": 44,
-   "CAG": 44,
-   "CCL": 44,
-   "CDE": 44,
-   "CFG": 44,
-   "CHWY": 44,
-   "CIFR": 44,
-   "CLF": 44,
-   "CLSK": 44,
-   "CMCSA": 44,
-   "CNP": 44,
-   "CORZ": 44,
-   "CSCO": 44,
-   "CSX": 44,
-   "CVS": 44,
-   "D": 44,
-   "DAL": 44,
-   "DKNG": 44,
-   "DOCU": 44,
-   "DVN": 44,
-   "EPD": 44,
-   "ERIC": 44,
-   "EXC": 44,
-   "F": 44,
-   "FCX": 44,
-   "FE": 44,
-   "FITB": 44,
-   "GIS": 44,
-   "GM": 44,
-   "GME": 44,
-   "HAL": 44,
-   "HBAN": 44,
-   "HL": 44,
-   "HOOD": 44,
-   "HPE": 44,
-   "HPQ": 44,
-   "HUT": 44,
-   "ING": 43,
-   "INTC": 44,
-   "IONQ": 44,
-   "IREN": 44,
-   "ITUB": 44,
-   "JD": 44,
-   "KDP": 44,
-   "KEY": 44,
-   "KGC": 44,
-   "KHC": 44,
-   "KMI": 44,
-   "KO": 44,
-   "KR": 44,
-   "KSS": 39,
-   "LEVI": 44,
-   "LUV": 44,
-   "LYFT": 44,
-   "M": 44,
-   "MARA": 44,
-   "MO": 44,
-   "NCLH": 44,
-   "NEE": 44,
-   "NKE": 44,
-   "NLY": 44,
-   "NOK": 44,
-   "NU": 44,
-   "ON": 43,
-   "OXY": 44,
-   "PATH": 44,
-   "PBR": 44,
-   "PCG": 44,
-   "PFE": 44,
-   "PINS": 44,
-   "PPL": 44,
-   "PYPL": 44,
-   "QBTS": 44,
-   "RBLX": 44,
-   "RF": 44,
-   "RGTI": 44,
-   "RIOT": 44,
-   "RIVN": 44,
-   "RKLB": 44,
-   "S": 44,
-   "SCHW": 44,
-   "SLB": 44,
-   "SMCI": 44,
-   "SNAP": 44,
-   "SO": 44,
-   "SOFI": 44,
-   "T": 44,
-   "TFC": 44,
-   "TSN": 44,
-   "U": 44,
-   "UBER": 44,
-   "USB": 44,
-   "VALE": 44,
-   "VFC": 44,
-   "VZ": 44,
-   "WFC": 44,
-   "WMB": 44,
-   "WULF": 44,
-   "BABA": 44,
-   "BBVA": 44,
-   "BEN": 44,
-   "HRL": 44,
-   "ZM": 44,
-   "BTU": 43,
-   "OKE": 43,
-   "IVZ": 44,
-   "RETO": 34,
-   "URBN": 43,
-   "BNAI": 44,
-   "GOLD": 43
+   "AA": 55,
+   "AAL": 55,
+   "AEO": 55,
+   "AES": 55,
+   "AFRM": 55,
+   "AG": 55,
+   "AGNC": 55,
+   "ALK": 55,
+   "AMCR": 53,
+   "APA": 55,
+   "APLD": 55,
+   "ASTS": 55,
+   "BAC": 55,
+   "BMY": 55,
+   "BSX": 55,
+   "CAG": 55,
+   "CCL": 55,
+   "CDE": 55,
+   "CFG": 55,
+   "CHWY": 55,
+   "CIFR": 55,
+   "CLF": 55,
+   "CLSK": 55,
+   "CMCSA": 55,
+   "CNP": 55,
+   "CORZ": 55,
+   "CSCO": 55,
+   "CSX": 55,
+   "CVS": 55,
+   "D": 55,
+   "DAL": 55,
+   "DKNG": 55,
+   "DOCU": 55,
+   "DVN": 55,
+   "EPD": 55,
+   "ERIC": 53,
+   "EXC": 55,
+   "F": 55,
+   "FCX": 55,
+   "FE": 54,
+   "FITB": 55,
+   "GIS": 55,
+   "GM": 55,
+   "GME": 55,
+   "HAL": 55,
+   "HBAN": 55,
+   "HL": 55,
+   "HOOD": 55,
+   "HPE": 55,
+   "HPQ": 55,
+   "HUT": 55,
+   "ING": 55,
+   "INTC": 55,
+   "IONQ": 55,
+   "IREN": 55,
+   "ITUB": 55,
+   "JD": 55,
+   "KDP": 55,
+   "KEY": 55,
+   "KGC": 55,
+   "KHC": 55,
+   "KMI": 55,
+   "KO": 55,
+   "KR": 55,
+   "KSS": 55,
+   "LEVI": 55,
+   "LUV": 55,
+   "LYFT": 55,
+   "M": 55,
+   "MARA": 55,
+   "MO": 55,
+   "NCLH": 55,
+   "NEE": 55,
+   "NKE": 55,
+   "NLY": 54,
+   "NOK": 55,
+   "NU": 55,
+   "ON": 53,
+   "OXY": 55,
+   "PATH": 55,
+   "PBR": 55,
+   "PCG": 55,
+   "PFE": 55,
+   "PINS": 55,
+   "PPL": 55,
+   "PYPL": 55,
+   "QBTS": 55,
+   "RBLX": 55,
+   "RF": 55,
+   "RGTI": 55,
+   "RIOT": 55,
+   "RIVN": 55,
+   "RKLB": 55,
+   "S": 55,
+   "SCHW": 55,
+   "SLB": 55,
+   "SMCI": 55,
+   "SNAP": 55,
+   "SO": 55,
+   "SOFI": 55,
+   "T": 55,
+   "TFC": 55,
+   "TSN": 55,
+   "U": 55,
+   "UBER": 55,
+   "USB": 55,
+   "VALE": 55,
+   "VFC": 55,
+   "VZ": 55,
+   "WFC": 54,
+   "WMB": 55,
+   "WULF": 55,
+   "BABA": 55,
+   "BBVA": 54,
+   "BEN": 55,
+   "HRL": 54,
+   "ZM": 55,
+   "BTU": 55,
+   "OKE": 54,
+   "IVZ": 55,
+   "RETO": 55,
+   "URBN": 52,
+   "BNAI": 55,
+   "GOLD": 55
   },
   "scanned": 173,
   "eligible": 122,
@@ -4191,24 +4174,59 @@
     0.036313
    ],
    "slippage_entry": -0.0133
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "GME",
+   "setup": "ORB15_V1",
+   "qty": 1.88275,
+   "entry": 26.12,
+   "exit": 26.09,
+   "stop": 25.87,
+   "target": 26.66,
+   "pnl": -0.0565,
+   "R": -0.12,
+   "how": "closed below VWAP: momentum failed",
+   "entered": "2026-12-01T14:54:06.449736+00:00",
+   "exited": "2026-12-01T15:25:06.434091+00:00",
+   "why_in": "close 26.12 > OR high 26.09, RVOL 2.2, bar vol 15.6x, above VWAP",
+   "conditions": {
+    "or_high": 26.09,
+    "or_low": 25.64,
+    "or_pct": 0.0172,
+    "vwap": 26.00002147715656
+   },
+   "rvol": 2.199696108272374,
+   "entry_quote": [
+    26.1,
+    26.13,
+    0.397581
+   ],
+   "slippage_entry": -0.06
   }
  ],
  "shadow": {
   "ORB15_V1": {
-   "open": {
-    "symbol": "GME",
-    "setup": "ORB15_V1",
-    "m": 22,
-    "ref": 26.12,
-    "stop": 25.865000000000002,
-    "target": 26.63,
-    "rvol": 2.199696108272374,
-    "why": "close 26.12 > OR high 26.09, RVOL 2.2, bar vol 15.6x, above VWAP"
-   },
+   "open": null,
    "entries": 1,
-   "day_R": 0.0,
-   "busy_until": -1,
-   "trades": []
+   "day_R": -0.0079,
+   "busy_until": 54,
+   "trades": [
+    {
+     "setup": "ORB15_V1",
+     "symbol": "GME",
+     "m": 22,
+     "entry": 26.1561,
+     "exit": 26.1538,
+     "risk": 0.2911,
+     "R": -0.0079,
+     "how": "closed below VWAP",
+     "mins": 32,
+     "rvol": 2.199696108272374,
+     "stop": 25.865000000000002,
+     "exit_m": 54
+    }
+   ]
   },
   "PULLBACK_VWAP_V1": {
    "open": {
