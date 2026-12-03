@@ -10343,3 +10343,6 @@
 {"t": "2026-12-03T18:56:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CVS", "m": 265, "reason": "relative volume 0.82 below 1.5"}
 {"t": "2026-12-03T19:00:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "ALK", "m": 269, "reason": "relative volume 0.78 below 1.5"}
 {"t": "2026-12-03T19:04:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "MO", "m": 273, "reason": "relative volume 0.8 below 1.5"}
+{"t": "2026-12-03T19:16:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "KEY", "m": 285, "reason": "relative volume 1.0 below 1.5"}
+{"t": "2026-12-03T19:16:07+00:00", "date": "2026-12-03", "event": "signal", "setup": "PULLBACK_VWAP_V1", "symbol": "PATH", "m": 285, "ref": 11.49, "stop": 11.455, "target": 11.56, "rvol": 2.38, "why": "uptrend above VWAP, pullback touched VWAP 11.47, close above prior high, RVOL 2.4", "conditions": {"vwap": 11.472601417554758, "pattern": "close above prior high"}, "stale": false}
+{"t": "2026-12-03T19:18:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "HOOD", "m": 287, "reason": "stop too tight (0.12% < 0.25%): noise would stop it out"}
