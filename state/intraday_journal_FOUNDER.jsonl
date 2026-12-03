@@ -10304,3 +10304,6 @@
 {"t": "2026-12-03T17:51:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "ON", "m": 200, "reason": "relative volume 0.87 below 1.5"}
 {"t": "2026-12-03T17:51:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "QBTS", "m": 200, "reason": "continuation breakout volume not confirmed"}
 {"t": "2026-12-03T17:52:07+00:00", "date": "2026-12-03", "event": "signal", "setup": "MOMO_CONT_V1", "symbol": "RGTI", "m": 201, "ref": 12.03, "stop": 11.935, "target": 12.22, "rvol": 3.07, "why": "up 10.1% from open, 10-bar base 11.95-12.01 above VWAP, breakout close 12.03, RVOL 3.1", "conditions": {"base_high": 12.01, "base_low": 11.945, "move": 0.1008}, "stale": false}
+{"t": "2026-12-03T17:54:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "KSS", "m": 203, "reason": "relative volume 0.39 below 1.5"}
+{"t": "2026-12-03T17:56:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "F", "m": 205, "reason": "relative volume 1.4 below 1.5"}
+{"t": "2026-12-03T18:02:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CCL", "m": 211, "reason": "relative volume 0.57 below 1.5"}
