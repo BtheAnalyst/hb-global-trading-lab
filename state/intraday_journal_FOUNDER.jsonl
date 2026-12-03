@@ -10319,3 +10319,8 @@
 {"t": "2026-12-03T18:18:07+00:00", "date": "2026-12-03", "event": "signal", "setup": "MOMO_CONT_V1", "symbol": "AEO", "m": 227, "ref": 20.595, "stop": 20.495, "target": 20.795, "rvol": 2.97, "why": "up 6.9% from open, 10-bar base 20.50-20.59 above VWAP, breakout close 20.59, RVOL 3.0", "conditions": {"base_high": 20.59, "base_low": 20.505, "move": 0.0685}, "stale": false}
 {"t": "2026-12-03T18:19:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "KR", "m": 228, "reason": "continuation breakout volume not confirmed"}
 {"t": "2026-12-03T18:24:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "IONQ", "m": 233, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-03T18:27:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "ON", "m": 236, "reason": "relative volume 0.89 below 1.5"}
+{"t": "2026-12-03T18:28:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "NCLH", "m": 237, "reason": "relative volume 0.45 below 1.5"}
+{"t": "2026-12-03T18:32:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "BSX", "m": 241, "reason": "relative volume 0.93 below 1.5"}
+{"t": "2026-12-03T18:33:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "ZM", "m": 242, "reason": "relative volume 0.76 below 1.5"}
+{"t": "2026-12-03T18:34:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "KR", "m": 243, "reason": "breakout bar closed weak"}
