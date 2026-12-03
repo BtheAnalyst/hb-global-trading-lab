@@ -10348,3 +10348,4 @@
 {"t": "2026-12-03T19:18:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "HOOD", "m": 287, "reason": "stop too tight (0.12% < 0.25%): noise would stop it out"}
 {"t": "2026-12-03T19:26:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "PBR", "m": 295, "reason": "relative volume 0.88 below 1.5"}
 {"t": "2026-12-03T19:31:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "HOOD", "m": 300, "reason": "stop too tight (0.04% < 0.25%): noise would stop it out"}
+{"t": "2026-12-03T20:51:07+00:00", "date": "2026-12-03", "event": "shadow_trade", "setup": "MOMO_CONT_V1", "symbol": "KR", "m": 33, "entry": 67.6476, "exit": 67.957, "risk": 0.6026, "R": 0.5135, "how": "end of day flatten (15", "mins": 347, "rvol": 5.3212110393307706, "stop": 67.045, "exit_m": 380}
