@@ -136,3 +136,33 @@
 {"t": "2026-11-13", "pid": "D_70_30_vault", "event": "pass", "sleeve": ["SPY", "EFA"], "orders": 0, "refused": 0, "alerts": []}
 {"t": "2026-11-13", "pid": "FOUNDER", "event": "refused", "symbol": "VTI", "side": "buy", "reason": "ETF allocation strategy frozen (Oct 28 directive): no new ETF orders; liquidation needs the founder's approval"}
 {"t": "2026-11-13", "pid": "FOUNDER", "event": "pass", "sleeve": ["SPY", "EFA"], "orders": 0, "refused": 1, "alerts": []}
+{"t": "2026-12-03", "pid": "A_vti", "event": "fill", "symbol": "VTI", "side": "buy", "qty": 0.27405519471621587, "price": 364.89, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-03", "pid": "A_vti", "event": "pass", "sleeve": [], "orders": 1, "refused": 0, "alerts": []}
+{"t": "2026-12-03", "pid": "B_90_10", "event": "fill", "symbol": "EFA", "side": "sell", "qty": 0.09589204791817171, "price": 101.84, "reason": "left the top ranks or fell below its trend", "pnl": -0.12}
+{"t": "2026-12-03", "pid": "B_90_10", "event": "fill", "symbol": "VTI", "side": "buy", "qty": 0.2465727845165073, "price": 364.89, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-03", "pid": "B_90_10", "event": "fill", "symbol": "VNQ", "side": "buy", "qty": 0.10571335318932266, "price": 95.11, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-03", "pid": "B_90_10", "event": "pass", "sleeve": ["SPY", "VNQ"], "orders": 3, "refused": 0, "alerts": []}
+{"t": "2026-12-03", "pid": "C_80_20", "event": "fill", "symbol": "EFA", "side": "sell", "qty": 0.1916063002149572, "price": 101.84, "reason": "left the top ranks or fell below its trend", "pnl": -0.24}
+{"t": "2026-12-03", "pid": "C_80_20", "event": "fill", "symbol": "VTI", "side": "buy", "qty": 0.21910786692582412, "price": 364.89, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-03", "pid": "C_80_20", "event": "fill", "symbol": "VNQ", "side": "buy", "qty": 0.21134785783066515, "price": 95.11, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-03", "pid": "C_80_20", "event": "pass", "sleeve": ["SPY", "VNQ"], "orders": 3, "refused": 0, "alerts": []}
+{"t": "2026-12-03", "pid": "D_70_30", "event": "fill", "symbol": "EFA", "side": "sell", "qty": 0.2871427568903565, "price": 101.84, "reason": "left the top ranks or fell below its trend", "pnl": -0.35}
+{"t": "2026-12-03", "pid": "D_70_30", "event": "fill", "symbol": "VTI", "side": "buy", "qty": 0.19166028974335214, "price": 364.89, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-03", "pid": "D_70_30", "event": "fill", "symbol": "VNQ", "side": "buy", "qty": 0.3169040928605112, "price": 95.11, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-03", "pid": "D_70_30", "event": "pass", "sleeve": ["SPY", "VNQ"], "orders": 3, "refused": 0, "alerts": []}
+{"t": "2026-12-03", "pid": "A_vti_vault", "event": "fill", "symbol": "VTI", "side": "buy", "qty": 0.27405519471621587, "price": 364.89, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-03", "pid": "A_vti_vault", "event": "pass", "sleeve": [], "orders": 1, "refused": 0, "alerts": []}
+{"t": "2026-12-03", "pid": "B_90_10_vault", "event": "fill", "symbol": "EFA", "side": "sell", "qty": 0.09589204791817171, "price": 101.84, "reason": "left the top ranks or fell below its trend", "pnl": -0.12}
+{"t": "2026-12-03", "pid": "B_90_10_vault", "event": "fill", "symbol": "VTI", "side": "buy", "qty": 0.2465727845165073, "price": 364.89, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-03", "pid": "B_90_10_vault", "event": "fill", "symbol": "VNQ", "side": "buy", "qty": 0.10571335318932266, "price": 95.11, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-03", "pid": "B_90_10_vault", "event": "pass", "sleeve": ["SPY", "VNQ"], "orders": 3, "refused": 0, "alerts": []}
+{"t": "2026-12-03", "pid": "C_80_20_vault", "event": "fill", "symbol": "EFA", "side": "sell", "qty": 0.1916063002149572, "price": 101.84, "reason": "left the top ranks or fell below its trend", "pnl": -0.24}
+{"t": "2026-12-03", "pid": "C_80_20_vault", "event": "fill", "symbol": "VTI", "side": "buy", "qty": 0.21910786692582412, "price": 364.89, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-03", "pid": "C_80_20_vault", "event": "fill", "symbol": "VNQ", "side": "buy", "qty": 0.21134785783066515, "price": 95.11, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-03", "pid": "C_80_20_vault", "event": "pass", "sleeve": ["SPY", "VNQ"], "orders": 3, "refused": 0, "alerts": []}
+{"t": "2026-12-03", "pid": "D_70_30_vault", "event": "fill", "symbol": "EFA", "side": "sell", "qty": 0.2871427568903565, "price": 101.84, "reason": "left the top ranks or fell below its trend", "pnl": -0.35}
+{"t": "2026-12-03", "pid": "D_70_30_vault", "event": "fill", "symbol": "VTI", "side": "buy", "qty": 0.19166028974335214, "price": 364.89, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-03", "pid": "D_70_30_vault", "event": "fill", "symbol": "VNQ", "side": "buy", "qty": 0.3169040928605112, "price": 95.11, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-03", "pid": "D_70_30_vault", "event": "pass", "sleeve": ["SPY", "VNQ"], "orders": 3, "refused": 0, "alerts": []}
+{"t": "2026-12-03", "pid": "FOUNDER", "event": "refused", "symbol": "VTI", "side": "buy", "reason": "ETF allocation strategy frozen (Oct 28 directive): no new ETF orders; liquidation needs the founder's approval"}
+{"t": "2026-12-03", "pid": "FOUNDER", "event": "pass", "sleeve": ["SPY", "VNQ"], "orders": 0, "refused": 1, "alerts": []}
