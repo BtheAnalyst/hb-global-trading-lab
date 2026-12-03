@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T11:41:14-05:00",
+ "at": "2026-12-03T12:22:49-05:00",
  "mode": "paper",
  "exit_code": 0,
  "problem": false,
@@ -12,7 +12,7 @@
   {
    "level": "notice",
    "title": "Quotes",
-   "message": "BIL 91.40/91.41 (0.01%); EEM 60.50/60.51 (0.02%); EFA 101.84/101.85 (0.01%); GLD 332.95/345.45 (3.69%); IWM 276.39/276.41 (0.01%); QQQ 673.56/673.61 (0.01%); SPY 739.08/739.32 (0.03%); TLT 79.67/79.69 (0.03%); VNQ 95.09/95.11 (0.02%); VTI 364.82/364.89 (0.02%)"
+   "message": "BIL 91.40/91.41 (0.01%); EEM 60.45/60.46 (0.02%); EFA 101.86/101.87 (0.01%); GLD 332.95/342.86 (2.93%); IWM 276.60/276.61 (0.00%); QQQ 673.89/673.95 (0.01%); SPY 739.72/739.88 (0.02%); TLT 79.63/79.64 (0.01%); VNQ 95.09/95.10 (0.01%); VTI 365.16/365.23 (0.02%)"
   },
   {
    "level": "notice",
@@ -22,12 +22,7 @@
   {
    "level": "notice",
    "title": "Engine pass",
-   "message": "A_vti: buy VTI $100.00 | credited the $100.00 monthly contribution (on the books; no real transfer) || B_90_10: sell EFA $9.77, buy VTI $89.97, buy VNQ $10.05 | credited the $100.00 monthly contribution (on the books; no real transfer); sleeve ['SPY', 'EFA'] -> ['SPY', 'VNQ'] || C_80_20: sell EFA $19.51, buy VTI $79.95, buy VNQ $20.10 | credited the $100.00 monthly contribution (on the books; no real transfer); sleeve ['SPY', 'EFA'] -> ['SPY', 'VNQ'] || D_70_30: sell EFA $29.24, buy VTI $69.93, buy VNQ $30.14 | credited the $100.00 monthly contribution (on the books; no real transfer); sleeve ['SPY', 'EFA'] -> ['SPY', 'VNQ'] || A_vti_vault: buy VTI $100.00 | credited the $100.00 monthly contribution (on the books; no real transfer) || B_90_10_vault: sell EFA $9.77, buy VTI $89.97, buy VNQ $10.05 | credited the $100.00 monthly contribution (on the books; no real transfer); sleeve ['SPY', 'EFA'] -> ['SPY', 'VNQ'] || C_80_20_vault: sell EFA $19.51, buy VTI $79.95, buy VNQ $20.10 | credited the $100.00 monthly contribution (on the books; no real transfer); sleeve ['SPY', 'EFA'] -> ['SPY', 'VNQ'] || D_70_30_vault: sell EFA $29.24, buy VTI $69.93, buy VNQ $30.14 | credited the $100.00 monthly contribution (on the books; no real transfer); sleeve ['SPY', 'EFA'] -> ['SPY', 'VNQ'] || FOUNDER: no orders | refused VTI: ETF allocation strategy frozen (Oct 28 directive): no new ETF orders; liquidation needs the founder's approval | credited the $100.00 monthly contribution (on the books; no real transfer); sleeve ['SPY', 'EFA'] -> ['SPY', 'VNQ']"
-  },
-  {
-   "level": "notice",
-   "title": "Founder ETF orders frozen",
-   "message": "buy VTI"
+   "message": "A_vti: no orders | already ran today: no second decision pass || B_90_10: no orders | already ran today: no second decision pass || C_80_20: no orders | already ran today: no second decision pass || D_70_30: no orders | already ran today: no second decision pass || A_vti_vault: no orders | already ran today: no second decision pass || B_90_10_vault: no orders | already ran today: no second decision pass || C_80_20_vault: no orders | already ran today: no second decision pass || D_70_30_vault: no orders | already ran today: no second decision pass || FOUNDER: no orders | already ran today: no second decision pass"
   },
   {
    "level": "notice",
