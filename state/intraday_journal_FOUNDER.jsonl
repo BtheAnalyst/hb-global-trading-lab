@@ -10056,3 +10056,23 @@
 {"t": "2026-12-03T15:36:07+00:00", "date": "2026-12-03", "event": "shadow_trade", "setup": "PULLBACK_VWAP_V1", "symbol": "HBAN", "m": 48, "entry": 14.3193, "exit": 14.2457, "risk": 0.0593, "R": -1.2405, "how": "stop", "mins": 17, "rvol": 1.7999299015385848, "stop": 14.26, "exit_m": 65}
 {"t": "2026-12-03T15:36:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "ARQQ", "m": 65, "reason": "opening range incomplete (missing minutes)"}
 {"t": "2026-12-03T15:37:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "ARQQ", "m": 66, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-03T15:38:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "ARQQ", "m": 67, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-03T15:39:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "PCG", "m": 68, "reason": "relative volume 0.85 below 1.5"}
+{"t": "2026-12-03T15:39:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "SO", "m": 68, "reason": "relative volume 0.67 below 1.5"}
+{"t": "2026-12-03T15:40:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "EXC", "m": 69, "reason": "relative volume 0.95 below 1.5"}
+{"t": "2026-12-03T15:40:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "ARQQ", "m": 69, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-03T15:40:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "ARQQ", "m": 69, "reason": "relative volume 0.24 below 1.5"}
+{"t": "2026-12-03T15:41:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "ARQQ", "m": 70, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-03T15:42:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "ARQQ", "m": 71, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-03T15:43:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CHWY", "m": 72, "reason": "relative volume 1.41 below 1.5"}
+{"t": "2026-12-03T15:43:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "ARQQ", "m": 72, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-03T15:44:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "IONQ", "m": 73, "reason": "stop too wide (2.17% > 1.50%)"}
+{"t": "2026-12-03T15:44:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "IREN", "m": 73, "reason": "relative volume 0.87 below 1.5"}
+{"t": "2026-12-03T15:44:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "QBTS", "m": 73, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-03T15:45:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "AEO", "m": 74, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-03T15:46:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "VZ", "m": 75, "reason": "relative volume 0.46 below 1.5"}
+{"t": "2026-12-03T15:46:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "ARQQ", "m": 75, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-03T15:47:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "LYFT", "m": 76, "reason": "relative volume 0.62 below 1.5"}
+{"t": "2026-12-03T15:47:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "SOFI", "m": 76, "reason": "relative volume 0.54 below 1.5"}
+{"t": "2026-12-03T15:47:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "ARQQ", "m": 76, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-03T15:48:07+00:00", "date": "2026-12-03", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "ARQQ", "m": 77, "reason": "opening range incomplete (missing minutes)"}
