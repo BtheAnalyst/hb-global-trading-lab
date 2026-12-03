@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "account": "FOUNDER",
  "label": "PAPER TRADING (FOUNDER account) - simulated, not real money",
  "mode": "paper",
@@ -8,86 +8,70 @@
  ],
  "scanned": 173,
  "eligible": 120,
- "signals": 2,
- "trades": [
-  {
-   "date": "2026-12-02",
-   "symbol": "PCG",
-   "setup": "ORB15_V1",
-   "qty": 4.0,
-   "entry": 14.61,
-   "exit": 14.55,
-   "stop": 14.5,
-   "target": 14.83,
-   "pnl": -0.24,
-   "R": -0.545,
-   "how": "closed below VWAP: momentum failed",
-   "entered": "2026-12-02T14:50:06.456464+00:00",
-   "exited": "2026-12-02T15:04:06.446068+00:00",
-   "why_in": "close 14.60 > OR high 14.59, RVOL 2.0, bar vol 3.8x, above VWAP",
-   "conditions": {
-    "or_high": 14.59,
-    "or_low": 14.41,
-    "or_pct": 0.0123,
-    "vwap": 14.557481560842335
-   },
-   "rvol": 2.0175311379125445,
-   "entry_quote": [
-    14.6,
-    14.61,
-    0.332493
-   ],
-   "slippage_entry": -0.01
-  }
- ],
- "realized_pnl": -0.24,
- "settled_cash": 41.2893,
- "unsettled_cash": 58.2,
+ "signals": 18,
+ "trades": [],
+ "realized_pnl": 0,
+ "settled_cash": 99.4893,
+ "unsettled_cash": 0,
  "sleeve_equity": 99.4893,
  "allocated": 100.0,
  "shadow": {
   "ORB15_V1": {
-   "trades": 1,
-   "R": -0.662,
-   "detail": [
-    {
-     "setup": "ORB15_V1",
-     "symbol": "PCG",
-     "m": 18,
-     "entry": 14.6196,
-     "exit": 14.5404,
-     "risk": 0.1196,
-     "R": -0.6618,
-     "how": "closed below VWAP",
-     "mins": 15,
-     "rvol": 2.0175311379125445,
-     "stop": 14.5,
-     "exit_m": 33
-    }
-   ]
-  },
-  "PULLBACK_VWAP_V1": {
    "trades": 0,
    "R": 0,
    "detail": []
   },
+  "PULLBACK_VWAP_V1": {
+   "trades": 2,
+   "R": -2.353,
+   "detail": [
+    {
+     "setup": "PULLBACK_VWAP_V1",
+     "symbol": "HBAN",
+     "m": 48,
+     "entry": 14.3193,
+     "exit": 14.2457,
+     "risk": 0.0593,
+     "R": -1.2405,
+     "how": "stop",
+     "mins": 17,
+     "rvol": 1.7999299015385848,
+     "stop": 14.26,
+     "exit_m": 65
+    },
+    {
+     "setup": "PULLBACK_VWAP_V1",
+     "symbol": "SMCI",
+     "m": 112,
+     "entry": 26.3513,
+     "exit": 26.0939,
+     "risk": 0.2313,
+     "R": -1.1129,
+     "how": "stop",
+     "mins": 113,
+     "rvol": 1.86987787526548,
+     "stop": 26.119999999999997,
+     "exit_m": 225
+    }
+   ]
+  },
   "MOMO_CONT_V1": {
    "trades": 1,
-   "R": -1.131,
+   "R": 0.514,
    "detail": [
     {
      "setup": "MOMO_CONT_V1",
-     "symbol": "NCLH",
-     "m": 31,
-     "entry": 19.6096,
-     "exit": 19.3556,
-     "risk": 0.2246,
-     "R": -1.1308,
-     "how": "stop",
-     "mins": 11,
-     "rvol": 1.8274716914222544,
-     "stop": 19.384999999999998,
-     "exit_m": 42
+     "symbol": "KR",
+     "m": 33,
+     "entry": 67.6476,
+     "exit": 67.957,
+     "risk": 0.6026,
+     "R": 0.5135,
+     "how": "end of day flatten (15",
+     "mins": 347,
+     "rvol": 5.3212110393307706,
+     "stop": 67.045,
+     "exit_m": 380
     }
    ]
   },
@@ -98,16 +82,16 @@
   }
  },
  "rejections": {
-  "ORB15_V1: relative volume # below #": 84,
+  "ORB15_V1: relative volume # below #": 66,
+  "ORB15_V1: opening range incomplete": 135,
+  "ORB15_V1: breakout bar volume not confirmed": 4,
   "ORB15_V1: opening range # outside ##": 5,
-  "ORB15_V1: opening range incomplete": 102,
-  "ORB15_V1: breakout bar volume not confirmed": 2,
-  "PULLBACK_VWAP_V1: relative volume # below #": 104,
-  "MOMO_CONT_V1: relative volume # below #": 193,
-  "PULLBACK_VWAP_V1: stop too tight": 7,
-  "MOMO_CONT_V1: continuation breakout volume not confirmed": 13,
-  "MOMO_CONT_V1: breakout bar closed weak": 2,
-  "MOMO_CONT_V1: stop too tight": 2
+  "PULLBACK_VWAP_V1: relative volume # below #": 77,
+  "PULLBACK_VWAP_V1: stop too tight": 9,
+  "MOMO_CONT_V1: continuation breakout volume not confirmed": 39,
+  "MOMO_CONT_V1: relative volume # below #": 134,
+  "MOMO_CONT_V1: stop too wide": 5,
+  "MOMO_CONT_V1: breakout bar closed weak": 3
  },
  "halted": null,
  "kill_switch": false,
