@@ -10642,3 +10642,11 @@
 {"t": "2026-12-04T17:51:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "AA", "m": 200, "reason": "relative volume 1.18 below 1.5"}
 {"t": "2026-12-04T17:51:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "HL", "m": 200, "reason": "relative volume 1.25 below 1.5"}
 {"t": "2026-12-04T17:51:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "RBLX", "m": 200, "reason": "relative volume 1.11 below 1.5"}
+{"t": "2026-12-04T17:53:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "HPE", "m": 202, "reason": "relative volume 1.32 below 1.5"}
+{"t": "2026-12-04T17:53:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "HRL", "m": 202, "reason": "relative volume 1.24 below 1.5"}
+{"t": "2026-12-04T17:55:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CIFR", "m": 204, "reason": "relative volume 0.92 below 1.5"}
+{"t": "2026-12-04T17:57:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "S", "m": 206, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-04T17:59:07+00:00", "date": "2026-12-04", "event": "shadow_trade", "setup": "MOMO_CONT_V1", "symbol": "S", "m": 184, "entry": 31.1561, "exit": 30.8391, "risk": 0.2861, "R": -1.1079, "how": "stop", "mins": 24, "rvol": 2.7242829326225952, "stop": 30.869999999999997, "exit_m": 208}
+{"t": "2026-12-04T18:01:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "DKNG", "m": 210, "reason": "relative volume 0.41 below 1.5"}
+{"t": "2026-12-04T18:01:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "KMI", "m": 210, "reason": "relative volume 0.92 below 1.5"}
+{"t": "2026-12-04T18:01:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "LUV", "m": 210, "reason": "relative volume 0.84 below 1.5"}
