@@ -10552,3 +10552,12 @@
 {"t": "2026-12-04T15:56:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "QBTS", "m": 85, "reason": "opening range 5.53% outside 0.4%-4%"}
 {"t": "2026-12-04T15:57:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "FE", "m": 86, "reason": "relative volume 1.21 below 1.5"}
 {"t": "2026-12-04T15:59:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "GOVX", "m": 88, "reason": "relative volume 0.13 below 1.5"}
+{"t": "2026-12-04T16:02:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "FE", "m": 91, "reason": "relative volume 1.28 below 2.0"}
+{"t": "2026-12-04T16:02:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "HL", "m": 91, "reason": "relative volume 1.02 below 1.5"}
+{"t": "2026-12-04T16:03:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "NOK", "m": 92, "reason": "relative volume 1.01 below 1.5"}
+{"t": "2026-12-04T16:03:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "PCG", "m": 92, "reason": "relative volume 0.85 below 1.5"}
+{"t": "2026-12-04T16:05:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "AG", "m": 94, "reason": "relative volume 0.74 below 1.5"}
+{"t": "2026-12-04T16:05:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "BYND", "m": 94, "reason": "relative volume 0.04 below 1.5"}
+{"t": "2026-12-04T16:06:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "CDE", "m": 95, "reason": "relative volume 0.8 below 2.0"}
+{"t": "2026-12-04T16:08:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CCL", "m": 97, "reason": "relative volume 0.89 below 1.5"}
+{"t": "2026-12-04T16:09:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "FITB", "m": 98, "reason": "stop too tight (0.07% < 0.25%): noise would stop it out"}
