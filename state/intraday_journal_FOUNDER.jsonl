@@ -10570,3 +10570,14 @@
 {"t": "2026-12-04T16:19:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "RGTI", "m": 108, "reason": "relative volume 1.41 below 1.5"}
 {"t": "2026-12-04T16:20:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "HPE", "m": 109, "reason": "relative volume 1.33 below 1.5"}
 {"t": "2026-12-04T16:20:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "RIVN", "m": 109, "reason": "relative volume 0.79 below 1.5"}
+{"t": "2026-12-04T16:24:06+00:00", "date": "2026-12-04", "event": "shadow_trade", "setup": "MOMO_CONT_V1", "symbol": "IONQ", "m": 83, "entry": 35.4604, "exit": 34.8751, "risk": 0.5504, "R": -1.0634, "how": "stop", "mins": 30, "rvol": 1.9700258824977623, "stop": 34.910000000000004, "exit_m": 113}
+{"t": "2026-12-04T16:24:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "GOVX", "m": 113, "reason": "relative volume 0.16 below 1.5"}
+{"t": "2026-12-04T16:27:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "KGC", "m": 116, "reason": "relative volume 1.14 below 1.5"}
+{"t": "2026-12-04T16:28:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "AA", "m": 117, "reason": "relative volume 1.26 below 1.5"}
+{"t": "2026-12-04T16:28:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "F", "m": 117, "reason": "relative volume 0.8 below 1.5"}
+{"t": "2026-12-04T16:30:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "ON", "m": 119, "reason": "relative volume 0.91 below 2.0"}
+{"t": "2026-12-04T16:31:06+00:00", "date": "2026-12-04", "event": "wide_dropped", "watched_before": 125, "watched_now": 125}
+{"t": "2026-12-04T16:31:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "HBAN", "m": 120, "reason": "relative volume 1.31 below 1.5"}
+{"t": "2026-12-04T16:32:06+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "IONQ", "m": 121, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-04T16:32:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "RBLX", "m": 121, "reason": "relative volume 1.31 below 1.5"}
+{"t": "2026-12-04T16:32:07+00:00", "date": "2026-12-04", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "RIVN", "m": 121, "reason": "relative volume 0.86 below 1.5"}
