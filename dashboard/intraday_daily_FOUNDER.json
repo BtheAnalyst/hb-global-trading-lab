@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-07",
  "account": "FOUNDER",
  "label": "PAPER TRADING (FOUNDER account) - simulated, not real money",
  "mode": "paper",
@@ -7,8 +7,8 @@
   "ORB15_V1"
  ],
  "scanned": 173,
- "eligible": 119,
- "signals": 4,
+ "eligible": 118,
+ "signals": 2,
  "trades": [],
  "realized_pnl": 0,
  "settled_cash": 99.4893,
@@ -22,58 +22,43 @@
    "detail": []
   },
   "PULLBACK_VWAP_V1": {
-   "trades": 1,
-   "R": -1.314,
+   "trades": 2,
+   "R": -2.503,
    "detail": [
     {
      "setup": "PULLBACK_VWAP_V1",
-     "symbol": "CLF",
-     "m": 42,
-     "entry": 11.4715,
-     "exit": 11.4236,
-     "risk": 0.0365,
-     "R": -1.3136,
+     "symbol": "CMCSA",
+     "m": 51,
+     "entry": 24.9099,
+     "exit": 24.7852,
+     "risk": 0.0999,
+     "R": -1.2484,
      "how": "stop",
-     "mins": 1,
-     "rvol": 1.5102933276129886,
-     "stop": 11.435,
-     "exit_m": 43
+     "mins": 8,
+     "rvol": 3.258283729356388,
+     "stop": 24.81,
+     "exit_m": 59
+    },
+    {
+     "setup": "PULLBACK_VWAP_V1",
+     "symbol": "AEO",
+     "m": 72,
+     "entry": 20.6206,
+     "exit": 20.5195,
+     "risk": 0.0806,
+     "R": -1.2548,
+     "how": "stop",
+     "mins": 5,
+     "rvol": 1.5824727896772657,
+     "stop": 20.54,
+     "exit_m": 77
     }
    ]
   },
   "MOMO_CONT_V1": {
-   "trades": 2,
-   "R": -2.171,
-   "detail": [
-    {
-     "setup": "MOMO_CONT_V1",
-     "symbol": "IONQ",
-     "m": 83,
-     "entry": 35.4604,
-     "exit": 34.8751,
-     "risk": 0.5504,
-     "R": -1.0634,
-     "how": "stop",
-     "mins": 30,
-     "rvol": 1.9700258824977623,
-     "stop": 34.910000000000004,
-     "exit_m": 113
-    },
-    {
-     "setup": "MOMO_CONT_V1",
-     "symbol": "S",
-     "m": 184,
-     "entry": 31.1561,
-     "exit": 30.8391,
-     "risk": 0.2861,
-     "R": -1.1079,
-     "how": "stop",
-     "mins": 24,
-     "rvol": 2.7242829326225952,
-     "stop": 30.869999999999997,
-     "exit_m": 208
-    }
-   ]
+   "trades": 0,
+   "R": 0,
+   "detail": []
   },
   "GAPGO_PB_V1": {
    "trades": 0,
@@ -82,16 +67,14 @@
   }
  },
  "rejections": {
-  "ORB15_V1: relative volume # below #": 43,
-  "ORB15_V1: opening range incomplete": 65,
-  "ORB15_V1: breakout bar closed weak": 1,
-  "ORB15_V1: opening range # outside ##": 5,
-  "PULLBACK_VWAP_V1: relative volume # below #": 78,
-  "MOMO_CONT_V1: relative volume # below #": 101,
+  "ORB15_V1: relative volume # below #": 31,
+  "ORB15_V1: opening range incomplete": 110,
+  "ORB15_V1: opening range # outside ##": 13,
   "ORB15_V1: breakout bar volume not confirmed": 2,
-  "MOMO_CONT_V1: continuation breakout volume not confirmed": 10,
-  "PULLBACK_VWAP_V1: stop too tight": 5,
-  "MOMO_CONT_V1: stop too wide": 2
+  "PULLBACK_VWAP_V1: relative volume # below #": 45,
+  "MOMO_CONT_V1: continuation breakout volume not confirmed": 2,
+  "PULLBACK_VWAP_V1: stop too tight": 3,
+  "MOMO_CONT_V1: relative volume # below #": 24
  },
  "halted": null,
  "kill_switch": false,
