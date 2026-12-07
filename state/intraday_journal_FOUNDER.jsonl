@@ -10865,3 +10865,17 @@
 {"t": "2026-12-07T15:34:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "SMCI", "m": 63, "reason": "relative volume 0.84 below 1.5"}
 {"t": "2026-12-07T15:35:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "HUT", "m": 64, "reason": "relative volume 0.49 below 1.5"}
 {"t": "2026-12-07T15:37:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CNP", "m": 66, "reason": "relative volume 1.29 below 1.5"}
+{"t": "2026-12-07T15:38:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 67, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-07T15:39:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "APLD", "m": 68, "reason": "opening range 4.88% outside 0.4%-4%"}
+{"t": "2026-12-07T15:40:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CHWY", "m": 69, "reason": "relative volume 1.35 below 1.5"}
+{"t": "2026-12-07T15:40:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "ERIC", "m": 69, "reason": "relative volume 1.26 below 1.5"}
+{"t": "2026-12-07T15:40:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "F", "m": 69, "reason": "relative volume 0.82 below 2.0"}
+{"t": "2026-12-07T15:41:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 70, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-07T15:42:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 71, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-07T15:43:06+00:00", "date": "2026-12-07", "event": "signal", "setup": "PULLBACK_VWAP_V1", "symbol": "AEO", "m": 72, "ref": 20.605, "stop": 20.54, "target": 20.735, "rvol": 1.58, "why": "uptrend above VWAP, pullback touched VWAP 20.53, hammer, RVOL 1.6", "conditions": {"vwap": 20.528425438116354, "pattern": "hammer"}, "stale": false}
+{"t": "2026-12-07T15:43:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "HPE", "m": 72, "reason": "relative volume 0.89 below 1.5"}
+{"t": "2026-12-07T15:45:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "DVN", "m": 74, "reason": "relative volume 1.09 below 1.5"}
+{"t": "2026-12-07T15:46:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "INTC", "m": 75, "reason": "relative volume 0.93 below 1.5"}
+{"t": "2026-12-07T15:47:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 76, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-07T15:48:06+00:00", "date": "2026-12-07", "event": "shadow_trade", "setup": "PULLBACK_VWAP_V1", "symbol": "AEO", "m": 72, "entry": 20.6206, "exit": 20.5195, "risk": 0.0806, "R": -1.2548, "how": "stop", "mins": 5, "rvol": 1.5824727896772657, "stop": 20.54, "exit_m": 77}
+{"t": "2026-12-07T15:48:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 77, "reason": "opening range incomplete (missing minutes)"}
