@@ -10938,3 +10938,4 @@
 {"t": "2026-12-07T18:53:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "SOFI", "m": 262, "reason": "relative volume 0.8 below 1.5"}
 {"t": "2026-12-07T18:58:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "VZ", "m": 267, "reason": "relative volume 1.23 below 1.5"}
 {"t": "2026-12-07T19:12:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "S", "m": 281, "reason": "stop too tight (0.12% < 0.25%): noise would stop it out"}
+{"t": "2026-12-07T19:28:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "S", "m": 297, "reason": "stop too tight (0.18% < 0.25%): noise would stop it out"}
