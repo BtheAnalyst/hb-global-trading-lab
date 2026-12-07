@@ -10904,3 +10904,5 @@
 {"t": "2026-12-07T16:27:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CIFR", "m": 116, "reason": "relative volume 0.83 below 1.5"}
 {"t": "2026-12-07T16:29:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 118, "reason": "opening range incomplete (missing minutes)"}
 {"t": "2026-12-07T16:31:06+00:00", "date": "2026-12-07", "event": "wide_dropped", "watched_before": 120, "watched_now": 120}
+{"t": "2026-12-07T16:50:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "NOK", "m": 139, "reason": "relative volume 0.92 below 1.5"}
+{"t": "2026-12-07T16:53:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CIFR", "m": 142, "reason": "relative volume 0.8 below 1.5"}
