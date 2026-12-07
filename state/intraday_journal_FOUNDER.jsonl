@@ -10879,3 +10879,11 @@
 {"t": "2026-12-07T15:47:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 76, "reason": "opening range incomplete (missing minutes)"}
 {"t": "2026-12-07T15:48:06+00:00", "date": "2026-12-07", "event": "shadow_trade", "setup": "PULLBACK_VWAP_V1", "symbol": "AEO", "m": 72, "entry": 20.6206, "exit": 20.5195, "risk": 0.0806, "R": -1.2548, "how": "stop", "mins": 5, "rvol": 1.5824727896772657, "stop": 20.54, "exit_m": 77}
 {"t": "2026-12-07T15:48:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 77, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-07T15:49:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "OXY", "m": 78, "reason": "relative volume 0.74 below 1.5"}
+{"t": "2026-12-07T15:50:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "HL", "m": 79, "reason": "relative volume 1.07 below 1.5"}
+{"t": "2026-12-07T15:50:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 79, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-07T15:53:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CORZ", "m": 82, "reason": "relative volume 0.99 below 1.5"}
+{"t": "2026-12-07T15:54:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "F", "m": 83, "reason": "relative volume 0.79 below 1.5"}
+{"t": "2026-12-07T15:57:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CIFR", "m": 86, "reason": "relative volume 0.93 below 1.5"}
+{"t": "2026-12-07T15:57:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 86, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-07T15:59:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "HUT", "m": 88, "reason": "relative volume 0.4 below 1.5"}
