@@ -10899,3 +10899,8 @@
 {"t": "2026-12-07T16:16:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CORZ", "m": 105, "reason": "relative volume 0.88 below 1.5"}
 {"t": "2026-12-07T16:21:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "BAC", "m": 110, "reason": "relative volume 1.01 below 1.5"}
 {"t": "2026-12-07T16:21:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 110, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-07T16:23:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 112, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-07T16:25:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 114, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-07T16:27:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CIFR", "m": 116, "reason": "relative volume 0.83 below 1.5"}
+{"t": "2026-12-07T16:29:07+00:00", "date": "2026-12-07", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 118, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-07T16:31:06+00:00", "date": "2026-12-07", "event": "wide_dropped", "watched_before": 120, "watched_now": 120}
