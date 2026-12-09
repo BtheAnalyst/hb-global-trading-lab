@@ -11323,3 +11323,6 @@
 {"t": "2026-12-09T18:52:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CIFR", "m": 261, "reason": "relative volume 0.89 below 1.5"}
 {"t": "2026-12-09T18:53:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "HOOD", "m": 262, "reason": "relative volume 0.73 below 1.5"}
 {"t": "2026-12-09T18:54:07+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "ON", "m": 263, "reason": "relative volume 0.89 below 1.5"}
+{"t": "2026-12-09T18:59:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CLF", "m": 268, "reason": "relative volume 0.85 below 1.5"}
+{"t": "2026-12-09T19:05:06+00:00", "date": "2026-12-09", "event": "shadow_trade", "setup": "PULLBACK_VWAP_V1", "symbol": "NU", "m": 88, "entry": 12.9429, "exit": 12.8771, "risk": 0.0829, "R": -0.7937, "how": "bearish engulfing below VWAP", "mins": 186, "rvol": 2.8815478099134713, "stop": 12.86, "exit_m": 274}
+{"t": "2026-12-09T19:08:06+00:00", "date": "2026-12-09", "event": "shadow_trade", "setup": "MOMO_CONT_V1", "symbol": "ALK", "m": 246, "entry": 35.4054, "exit": 34.965, "risk": 0.3654, "R": -1.2053, "how": "stop", "mins": 31, "rvol": 1.5495768267509602, "stop": 35.04, "exit_m": 277}
