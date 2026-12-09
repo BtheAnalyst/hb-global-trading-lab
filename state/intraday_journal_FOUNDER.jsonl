@@ -11310,3 +11310,11 @@
 {"t": "2026-12-09T18:33:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "JD", "m": 242, "reason": "relative volume 0.43 below 1.5"}
 {"t": "2026-12-09T18:34:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "NKE", "m": 243, "reason": "relative volume 0.76 below 1.5"}
 {"t": "2026-12-09T18:35:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "NU", "m": 244, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-09T18:37:06+00:00", "date": "2026-12-09", "event": "signal", "setup": "MOMO_CONT_V1", "symbol": "ALK", "m": 246, "ref": 35.35, "stop": 35.04, "target": 35.97, "rvol": 1.55, "why": "up 3.3% from open, 10-bar base 35.05-35.33 above VWAP, breakout close 35.35, RVOL 1.5", "conditions": {"base_high": 35.325, "base_low": 35.05, "move": 0.0329}, "stale": false}
+{"t": "2026-12-09T18:38:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CLF", "m": 247, "reason": "relative volume 0.83 below 1.5"}
+{"t": "2026-12-09T18:42:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "NCLH", "m": 251, "reason": "relative volume 0.72 below 1.5"}
+{"t": "2026-12-09T18:44:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CCL", "m": 253, "reason": "relative volume 1.14 below 1.5"}
+{"t": "2026-12-09T18:44:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "LYFT", "m": 253, "reason": "relative volume 0.9 below 1.5"}
+{"t": "2026-12-09T18:45:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CHWY", "m": 254, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-09T18:47:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "FE", "m": 256, "reason": "relative volume 1.27 below 1.5"}
+{"t": "2026-12-09T18:47:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "NU", "m": 256, "reason": "continuation breakout volume not confirmed"}
