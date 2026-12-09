@@ -11267,3 +11267,10 @@
 {"t": "2026-12-09T16:57:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "AAL", "m": 146, "reason": "relative volume 1.24 below 1.5"}
 {"t": "2026-12-09T16:57:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CMCSA", "m": 146, "reason": "relative volume 0.75 below 1.5"}
 {"t": "2026-12-09T17:04:07+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CLF", "m": 153, "reason": "relative volume 0.83 below 1.5"}
+{"t": "2026-12-09T17:06:07+00:00", "date": "2026-12-09", "event": "signal", "setup": "MOMO_CONT_V1", "symbol": "NU", "m": 155, "ref": 12.99, "stop": 12.935, "target": 13.1, "rvol": 2.52, "why": "up 2.9% from open, 10-bar base 12.95-12.97 above VWAP, breakout close 12.99, RVOL 2.5", "conditions": {"base_high": 12.97, "base_low": 12.945, "move": 0.0285}, "stale": false}
+{"t": "2026-12-09T17:08:07+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "EXC", "m": 157, "reason": "relative volume 0.89 below 1.5"}
+{"t": "2026-12-09T17:09:07+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "KMI", "m": 158, "reason": "relative volume 0.7 below 1.5"}
+{"t": "2026-12-09T17:09:07+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "NCLH", "m": 158, "reason": "relative volume 0.82 below 1.5"}
+{"t": "2026-12-09T17:10:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CHWY", "m": 159, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-09T17:14:07+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "DVN", "m": 163, "reason": "relative volume 0.82 below 1.5"}
+{"t": "2026-12-09T17:16:07+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "PBR", "m": 165, "reason": "relative volume 0.93 below 1.5"}
