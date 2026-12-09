@@ -11274,3 +11274,9 @@
 {"t": "2026-12-09T17:10:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CHWY", "m": 159, "reason": "continuation breakout volume not confirmed"}
 {"t": "2026-12-09T17:14:07+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "DVN", "m": 163, "reason": "relative volume 0.82 below 1.5"}
 {"t": "2026-12-09T17:16:07+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "PBR", "m": 165, "reason": "relative volume 0.93 below 1.5"}
+{"t": "2026-12-09T17:18:07+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "FE", "m": 167, "reason": "stop too tight (0.05% < 0.25%): noise would stop it out"}
+{"t": "2026-12-09T17:19:06+00:00", "date": "2026-12-09", "event": "shadow_trade", "setup": "MOMO_CONT_V1", "symbol": "CHWY", "m": 131, "entry": 26.4514, "exit": 26.8143, "risk": 0.1814, "R": 2.0, "how": "target", "mins": 37, "rvol": 5.733341583122935, "stop": 26.27, "exit_m": 168}
+{"t": "2026-12-09T17:20:07+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "NU", "m": 169, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-09T17:23:07+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CHWY", "m": 172, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-09T17:24:06+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "APA", "m": 173, "reason": "relative volume 0.83 below 1.5"}
+{"t": "2026-12-09T17:25:07+00:00", "date": "2026-12-09", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "NCLH", "m": 174, "reason": "relative volume 0.79 below 1.5"}
