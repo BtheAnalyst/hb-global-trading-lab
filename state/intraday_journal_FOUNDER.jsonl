@@ -11478,3 +11478,4 @@
 {"t": "2026-12-10T16:42:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "MATW", "m": 131, "reason": "relative volume 0.2 below 1.5"}
 {"t": "2026-12-10T16:52:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "AGNC", "m": 141, "reason": "continuation breakout volume not confirmed"}
 {"t": "2026-12-10T16:52:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "NLY", "m": 141, "reason": "relative volume 0.98 below 1.5"}
+{"t": "2026-12-10T17:12:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "VFC", "m": 161, "reason": "stop too tight (0.11% < 0.25%): noise would stop it out"}
