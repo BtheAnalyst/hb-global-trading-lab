@@ -11479,3 +11479,8 @@
 {"t": "2026-12-10T16:52:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "AGNC", "m": 141, "reason": "continuation breakout volume not confirmed"}
 {"t": "2026-12-10T16:52:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "NLY", "m": 141, "reason": "relative volume 0.98 below 1.5"}
 {"t": "2026-12-10T17:12:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "VFC", "m": 161, "reason": "stop too tight (0.11% < 0.25%): noise would stop it out"}
+{"t": "2026-12-10T17:17:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "PINS", "m": 166, "reason": "relative volume 0.93 below 1.5"}
+{"t": "2026-12-10T17:18:06+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "AMCR", "m": 167, "reason": "relative volume 1.2 below 1.5"}
+{"t": "2026-12-10T17:18:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "BSX", "m": 167, "reason": "relative volume 0.77 below 1.5"}
+{"t": "2026-12-10T17:18:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "GM", "m": 167, "reason": "stop too tight (0.07% < 0.25%): noise would stop it out"}
+{"t": "2026-12-10T17:22:07+00:00", "date": "2026-12-10", "event": "signal", "setup": "PULLBACK_VWAP_V1", "symbol": "RIVN", "m": 171, "ref": 11.105, "stop": 11.065, "target": 11.185, "rvol": 1.67, "why": "uptrend above VWAP, pullback touched VWAP 11.07, bullish engulfing, RVOL 1.7", "conditions": {"vwap": 11.068027282310426, "pattern": "bullish engulfing"}, "stale": false}
