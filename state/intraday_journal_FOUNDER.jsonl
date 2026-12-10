@@ -11489,3 +11489,5 @@
 {"t": "2026-12-10T17:32:08+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "PINS", "m": 180, "reason": "relative volume 1.25 below 1.5"}
 {"t": "2026-12-10T17:34:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "RIVN", "m": 183, "reason": "continuation breakout volume not confirmed"}
 {"t": "2026-12-10T17:41:07+00:00", "date": "2026-12-10", "event": "signal", "setup": "PULLBACK_VWAP_V1", "symbol": "RIVN", "m": 190, "ref": 11.105, "stop": 11.075, "target": 11.165, "rvol": 1.65, "why": "uptrend above VWAP, pullback touched VWAP 11.07, close above prior high, RVOL 1.6", "conditions": {"vwap": 11.070703461256274, "pattern": "close above prior high"}, "stale": false}
+{"t": "2026-12-10T17:43:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "DVN", "m": 192, "reason": "relative volume 0.89 below 1.5"}
+{"t": "2026-12-10T17:45:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "PINS", "m": 194, "reason": "continuation breakout volume not confirmed"}
