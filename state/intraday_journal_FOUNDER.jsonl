@@ -11500,3 +11500,6 @@
 {"t": "2026-12-10T18:27:07+00:00", "date": "2026-12-10", "event": "signal", "setup": "PULLBACK_VWAP_V1", "symbol": "AGNC", "m": 236, "ref": 7.93, "stop": 7.905, "target": 7.98, "rvol": 1.56, "why": "uptrend above VWAP, pullback touched VWAP 7.90, close above prior high, RVOL 1.6", "conditions": {"vwap": 7.904267576759219, "pattern": "close above prior high"}, "stale": false}
 {"t": "2026-12-10T18:33:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "PINS", "m": 242, "reason": "continuation breakout volume not confirmed"}
 {"t": "2026-12-10T18:36:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "AGNC", "m": 245, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-10T18:37:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "NLY", "m": 246, "reason": "relative volume 0.96 below 1.5"}
+{"t": "2026-12-10T18:38:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CAG", "m": 247, "reason": "relative volume 0.99 below 1.5"}
+{"t": "2026-12-10T18:46:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "GIS", "m": 255, "reason": "relative volume 0.88 below 1.5"}
