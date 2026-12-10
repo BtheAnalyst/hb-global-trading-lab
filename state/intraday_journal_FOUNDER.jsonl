@@ -11473,3 +11473,6 @@
 {"t": "2026-12-10T16:31:07+00:00", "date": "2026-12-10", "event": "shadow_trade", "setup": "PULLBACK_VWAP_V1", "symbol": "CCL", "m": 96, "entry": 29.4794, "exit": 29.3057, "risk": 0.1444, "R": -1.2031, "how": "stop", "mins": 24, "rvol": 1.6067076208425886, "stop": 29.334999999999997, "exit_m": 120}
 {"t": "2026-12-10T16:32:06+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CCL", "m": 121, "reason": "stop too tight (0.22% < 0.25%): noise would stop it out"}
 {"t": "2026-12-10T16:32:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "F", "m": 121, "reason": "relative volume 0.71 below 1.5"}
+{"t": "2026-12-10T16:33:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "FE", "m": 122, "reason": "relative volume 1.17 below 1.5"}
+{"t": "2026-12-10T16:34:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "EXC", "m": 123, "reason": "relative volume 0.73 below 1.5"}
+{"t": "2026-12-10T16:42:07+00:00", "date": "2026-12-10", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "MATW", "m": 131, "reason": "relative volume 0.2 below 1.5"}
