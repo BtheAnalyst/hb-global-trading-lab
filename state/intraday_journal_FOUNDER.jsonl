@@ -11887,3 +11887,12 @@
 {"t": "2026-12-11T17:57:07+00:00", "date": "2026-12-11", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "AEO", "m": 206, "reason": "relative volume 0.58 below 1.5"}
 {"t": "2026-12-11T17:57:07+00:00", "date": "2026-12-11", "event": "signal", "setup": "MOMO_CONT_V1", "symbol": "CHWY", "m": 206, "ref": 26.96, "stop": 26.88, "target": 27.12, "rvol": 2.82, "why": "up 7.2% from open, 10-bar base 26.89-26.95 above VWAP, breakout close 26.96, RVOL 2.8", "conditions": {"base_high": 26.95, "base_low": 26.89, "move": 0.0724}, "stale": false}
 {"t": "2026-12-11T17:59:07+00:00", "date": "2026-12-11", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "T", "m": 208, "reason": "relative volume 0.74 below 1.5"}
+{"t": "2026-12-11T18:01:07+00:00", "date": "2026-12-11", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "PATH", "m": 210, "reason": "relative volume 1.14 below 1.5"}
+{"t": "2026-12-11T18:01:07+00:00", "date": "2026-12-11", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "SOFI", "m": 210, "reason": "relative volume 0.91 below 1.5"}
+{"t": "2026-12-11T18:02:07+00:00", "date": "2026-12-11", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "FNKO", "m": 211, "reason": "relative volume 0.12 below 1.5"}
+{"t": "2026-12-11T18:06:07+00:00", "date": "2026-12-11", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "HPE", "m": 215, "reason": "relative volume 0.68 below 1.5"}
+{"t": "2026-12-11T18:06:07+00:00", "date": "2026-12-11", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "SNAP", "m": 215, "reason": "relative volume 0.62 below 1.5"}
+{"t": "2026-12-11T18:07:07+00:00", "date": "2026-12-11", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "PYPL", "m": 216, "reason": "relative volume 0.43 below 1.5"}
+{"t": "2026-12-11T18:10:07+00:00", "date": "2026-12-11", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "ON", "m": 219, "reason": "relative volume 1.11 below 1.5"}
+{"t": "2026-12-11T18:11:07+00:00", "date": "2026-12-11", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "INTC", "m": 220, "reason": "relative volume 0.87 below 1.5"}
+{"t": "2026-12-11T18:11:08+00:00", "date": "2026-12-11", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "RIVN", "m": 220, "reason": "relative volume 1.23 below 1.5"}
