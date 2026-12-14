@@ -12122,3 +12122,5 @@
 {"t": "2026-12-14T18:24:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "PCG", "m": 233, "reason": "relative volume 1.48 below 1.5"}
 {"t": "2026-12-14T18:28:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "TSN", "m": 237, "reason": "relative volume 1.01 below 1.5"}
 {"t": "2026-12-14T18:35:07+00:00", "date": "2026-12-14", "event": "signal", "setup": "MOMO_CONT_V1", "symbol": "CHWY", "m": 244, "ref": 27.75, "stop": 27.605, "target": 28.04, "rvol": 1.78, "why": "up 3.1% from open, 10-bar base 27.61-27.69 above VWAP, breakout close 27.75, RVOL 1.8", "conditions": {"base_high": 27.69, "base_low": 27.615, "move": 0.0313}, "stale": false}
+{"t": "2026-12-14T18:37:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "PCG", "m": 246, "reason": "relative volume 1.45 below 1.5"}
+{"t": "2026-12-14T18:43:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "APA", "m": 252, "reason": "relative volume 1.33 below 1.5"}
