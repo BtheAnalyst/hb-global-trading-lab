@@ -12097,3 +12097,7 @@
 {"t": "2026-12-14T16:35:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "RKLB", "m": 124, "reason": "stop too tight (0.09% < 0.25%): noise would stop it out"}
 {"t": "2026-12-14T16:39:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "KDP", "m": 128, "reason": "relative volume 0.56 below 1.5"}
 {"t": "2026-12-14T16:46:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "PPL", "m": 135, "reason": "relative volume 1.5 below 1.5"}
+{"t": "2026-12-14T16:51:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "PFE", "m": 140, "reason": "relative volume 1.21 below 1.5"}
+{"t": "2026-12-14T16:54:07+00:00", "date": "2026-12-14", "event": "signal", "setup": "MOMO_CONT_V1", "symbol": "CHWY", "m": 143, "ref": 27.87, "stop": 27.665, "target": 28.28, "rvol": 1.86, "why": "up 3.8% from open, 10-bar base 27.68-27.86 above VWAP, breakout close 27.87, RVOL 1.9", "conditions": {"base_high": 27.865, "base_low": 27.675, "move": 0.0378}, "stale": false}
+{"t": "2026-12-14T16:57:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "KR", "m": 146, "reason": "relative volume 0.95 below 1.5"}
+{"t": "2026-12-14T16:58:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "PCG", "m": 147, "reason": "relative volume 1.24 below 1.5"}
