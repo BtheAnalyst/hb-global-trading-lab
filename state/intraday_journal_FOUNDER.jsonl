@@ -12095,3 +12095,5 @@
 {"t": "2026-12-14T16:32:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "GIS", "m": 121, "reason": "relative volume 0.8 below 1.5"}
 {"t": "2026-12-14T16:34:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "NLY", "m": 123, "reason": "relative volume 0.94 below 1.5"}
 {"t": "2026-12-14T16:35:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "RKLB", "m": 124, "reason": "stop too tight (0.09% < 0.25%): noise would stop it out"}
+{"t": "2026-12-14T16:39:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "KDP", "m": 128, "reason": "relative volume 0.56 below 1.5"}
+{"t": "2026-12-14T16:46:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "PPL", "m": 135, "reason": "relative volume 1.5 below 1.5"}
