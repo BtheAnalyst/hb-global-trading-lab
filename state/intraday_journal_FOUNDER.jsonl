@@ -12129,3 +12129,6 @@
 {"t": "2026-12-14T18:57:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "AEO", "m": 266, "reason": "relative volume 0.64 below 1.5"}
 {"t": "2026-12-14T18:58:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "D", "m": 267, "reason": "relative volume 1.41 below 1.5"}
 {"t": "2026-12-14T18:58:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "SLB", "m": 267, "reason": "relative volume 1.25 below 1.5"}
+{"t": "2026-12-14T18:59:07+00:00", "date": "2026-12-14", "event": "signal", "setup": "MOMO_CONT_V1", "symbol": "CHWY", "m": 268, "ref": 27.73, "stop": 27.575, "target": 28.04, "rvol": 1.72, "why": "up 3.1% from open, 10-bar base 27.59-27.68 above VWAP, breakout close 27.73, RVOL 1.7", "conditions": {"base_high": 27.685, "base_low": 27.585, "move": 0.0311}, "stale": false}
+{"t": "2026-12-14T19:02:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "FITB", "m": 271, "reason": "relative volume 0.77 below 1.5"}
+{"t": "2026-12-14T19:02:07+00:00", "date": "2026-12-14", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "SCHW", "m": 271, "reason": "relative volume 0.78 below 1.5"}
