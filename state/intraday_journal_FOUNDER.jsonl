@@ -12348,3 +12348,10 @@
 {"t": "2026-12-15T16:09:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "IREN", "m": 98, "reason": "relative volume 0.8 below 1.5"}
 {"t": "2026-12-15T16:09:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "RKLB", "m": 98, "reason": "relative volume 1.27 below 1.5"}
 {"t": "2026-12-15T16:10:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "WULF", "m": 99, "reason": "opening range 5.63% outside 0.4%-4%"}
+{"t": "2026-12-15T16:11:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "GIS", "m": 100, "reason": "relative volume 1.19 below 1.5"}
+{"t": "2026-12-15T16:11:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 100, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-15T16:12:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "AFRM", "m": 101, "reason": "relative volume 1.07 below 2.0"}
+{"t": "2026-12-15T16:13:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 102, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-15T16:14:06+00:00", "date": "2026-12-15", "event": "signal", "setup": "MOMO_CONT_V1", "symbol": "CORZ", "m": 103, "ref": 10.5, "stop": 10.345, "target": 10.81, "rvol": 1.53, "why": "up 1.6% from open, 10-bar base 10.36-10.49 above VWAP, breakout close 10.50, RVOL 1.5", "conditions": {"base_high": 10.49, "base_low": 10.355, "move": 0.016}, "stale": false}
+{"t": "2026-12-15T16:17:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "SNAP", "m": 106, "reason": "relative volume 0.9 below 2.0"}
+{"t": "2026-12-15T16:19:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 108, "reason": "opening range incomplete (missing minutes)"}
