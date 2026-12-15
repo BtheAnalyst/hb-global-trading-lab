@@ -12430,3 +12430,5 @@
 {"t": "2026-12-15T19:11:07+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "ON", "m": 280, "reason": "relative volume 0.81 below 1.5"}
 {"t": "2026-12-15T19:18:07+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "AG", "m": 287, "reason": "relative volume 0.55 below 1.5"}
 {"t": "2026-12-15T19:18:07+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "SNAP", "m": 287, "reason": "relative volume 0.77 below 1.5"}
+{"t": "2026-12-15T19:29:07+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "TFC", "m": 298, "reason": "relative volume 1.12 below 1.5"}
+{"t": "2026-12-15T19:33:06+00:00", "date": "2026-12-15", "event": "shadow_trade", "setup": "PULLBACK_VWAP_V1", "symbol": "ERIC", "m": 198, "entry": 9.9399, "exit": 9.9001, "risk": 0.0299, "R": -1.3311, "how": "stop", "mins": 104, "rvol": 1.6953257592509543, "stop": 9.91, "exit_m": 302}
