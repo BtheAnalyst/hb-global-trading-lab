@@ -12423,3 +12423,8 @@
 {"t": "2026-12-15T18:53:07+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "RGTI", "m": 262, "reason": "relative volume 0.78 below 1.5"}
 {"t": "2026-12-15T18:58:07+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "TSN", "m": 267, "reason": "relative volume 1.0 below 1.5"}
 {"t": "2026-12-15T18:59:07+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "PCG", "m": 268, "reason": "relative volume 1.25 below 1.5"}
+{"t": "2026-12-15T19:05:07+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "KGC", "m": 274, "reason": "relative volume 0.78 below 1.5"}
+{"t": "2026-12-15T19:07:07+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "PPL", "m": 276, "reason": "stop too tight (0.17% < 0.25%): noise would stop it out"}
+{"t": "2026-12-15T19:08:07+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "HBAN", "m": 277, "reason": "relative volume 1.27 below 1.5"}
+{"t": "2026-12-15T19:08:07+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "HL", "m": 277, "reason": "relative volume 0.97 below 1.5"}
+{"t": "2026-12-15T19:11:07+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "ON", "m": 280, "reason": "relative volume 0.81 below 1.5"}
