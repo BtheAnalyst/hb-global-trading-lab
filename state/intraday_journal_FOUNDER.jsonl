@@ -12333,3 +12333,18 @@
 {"t": "2026-12-15T15:57:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "AFRM", "m": 86, "reason": "relative volume 1.07 below 1.5"}
 {"t": "2026-12-15T15:58:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 87, "reason": "opening range incomplete (missing minutes)"}
 {"t": "2026-12-15T15:59:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 88, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-15T16:01:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "RBLX", "m": 90, "reason": "relative volume 0.84 below 1.5"}
+{"t": "2026-12-15T16:01:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 90, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-15T16:03:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 92, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-15T16:04:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 93, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-15T16:05:06+00:00", "date": "2026-12-15", "event": "signal", "setup": "PULLBACK_VWAP_V1", "symbol": "CORZ", "m": 94, "ref": 10.38, "stop": 10.345, "target": 10.45, "rvol": 1.58, "why": "uptrend above VWAP, pullback touched VWAP 10.34, bullish engulfing, RVOL 1.6", "conditions": {"vwap": 10.339544053518981, "pattern": "bullish engulfing"}, "stale": false}
+{"t": "2026-12-15T16:07:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "RLAY", "m": 96, "reason": "relative volume 0.35 below 1.5"}
+{"t": "2026-12-15T16:08:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "IONQ", "m": 97, "reason": "relative volume 0.44 below 1.5"}
+{"t": "2026-12-15T16:08:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "QBTS", "m": 97, "reason": "relative volume 0.44 below 1.5"}
+{"t": "2026-12-15T16:08:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "RGTI", "m": 97, "reason": "relative volume 0.47 below 1.5"}
+{"t": "2026-12-15T16:08:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "URBN", "m": 97, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-15T16:08:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "WULF", "m": 97, "reason": "relative volume 0.98 below 1.5"}
+{"t": "2026-12-15T16:09:06+00:00", "date": "2026-12-15", "event": "shadow_trade", "setup": "PULLBACK_VWAP_V1", "symbol": "CORZ", "m": 94, "entry": 10.3804, "exit": 10.4511, "risk": 0.0354, "R": 2.0, "how": "target", "mins": 4, "rvol": 1.576761294888478, "stop": 10.345, "exit_m": 98}
+{"t": "2026-12-15T16:09:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "IREN", "m": 98, "reason": "relative volume 0.8 below 1.5"}
+{"t": "2026-12-15T16:09:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "RKLB", "m": 98, "reason": "relative volume 1.27 below 1.5"}
+{"t": "2026-12-15T16:10:06+00:00", "date": "2026-12-15", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "WULF", "m": 99, "reason": "opening range 5.63% outside 0.4%-4%"}
