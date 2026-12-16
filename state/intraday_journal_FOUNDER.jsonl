@@ -12654,3 +12654,15 @@
 {"t": "2026-12-16T16:05:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "LEVI", "m": 94, "reason": "relative volume 0.77 below 1.5"}
 {"t": "2026-12-16T16:06:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "SCHW", "m": 95, "reason": "relative volume 0.64 below 2.0"}
 {"t": "2026-12-16T16:07:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "RF", "m": 96, "reason": "relative volume 0.89 below 1.5"}
+{"t": "2026-12-16T16:12:07+00:00", "date": "2026-12-16", "event": "shadow_trade", "setup": "PULLBACK_VWAP_V1", "symbol": "PFE", "m": 87, "entry": 25.9409, "exit": 25.7992, "risk": 0.1159, "R": -1.2228, "how": "stop", "mins": 14, "rvol": 1.981385886569879, "stop": 25.825, "exit_m": 101}
+{"t": "2026-12-16T16:12:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "GME", "m": 101, "reason": "relative volume 0.51 below 1.5"}
+{"t": "2026-12-16T16:13:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CAG", "m": 102, "reason": "relative volume 0.87 below 1.5"}
+{"t": "2026-12-16T16:13:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "SO", "m": 102, "reason": "relative volume 1.3 below 1.5"}
+{"t": "2026-12-16T16:13:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "USB", "m": 102, "reason": "relative volume 1.07 below 1.5"}
+{"t": "2026-12-16T16:14:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "HPQ", "m": 103, "reason": "relative volume 0.61 below 1.5"}
+{"t": "2026-12-16T16:16:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "DOCU", "m": 105, "reason": "relative volume 0.51 below 2.0"}
+{"t": "2026-12-16T16:18:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "ETRA", "m": 107, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-16T16:19:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "KHC", "m": 108, "reason": "relative volume 0.86 below 1.5"}
+{"t": "2026-12-16T16:20:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "BBY", "m": 109, "reason": "relative volume 1.09 below 1.5"}
+{"t": "2026-12-16T16:20:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "TSN", "m": 109, "reason": "relative volume 1.54 below 2.0"}
+{"t": "2026-12-16T16:21:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "M", "m": 110, "reason": "relative volume 0.62 below 1.5"}
