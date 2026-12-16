@@ -12675,3 +12675,10 @@
 {"t": "2026-12-16T16:31:06+00:00", "date": "2026-12-16", "event": "wide_dropped", "watched_before": 123, "watched_now": 123}
 {"t": "2026-12-16T16:31:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "RF", "m": 120, "reason": "relative volume 0.94 below 1.5"}
 {"t": "2026-12-16T16:32:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "HPQ", "m": 121, "reason": "relative volume 0.68 below 1.5"}
+{"t": "2026-12-16T16:34:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "KR", "m": 123, "reason": "relative volume 0.77 below 1.5"}
+{"t": "2026-12-16T16:34:08+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "URBN", "m": 123, "reason": "relative volume 0.41 below 1.5"}
+{"t": "2026-12-16T16:35:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "KSS", "m": 124, "reason": "relative volume 1.21 below 1.5"}
+{"t": "2026-12-16T16:36:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "GIS", "m": 125, "reason": "relative volume 1.1 below 1.5"}
+{"t": "2026-12-16T16:41:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "M", "m": 130, "reason": "relative volume 0.61 below 1.5"}
+{"t": "2026-12-16T16:42:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "BAC", "m": 131, "reason": "stop too tight (0.05% < 0.25%): noise would stop it out"}
+{"t": "2026-12-16T16:42:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "PYPL", "m": 131, "reason": "breakout bar closed weak"}
