@@ -12635,3 +12635,11 @@
 {"t": "2026-12-16T15:48:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "BBY", "m": 77, "reason": "relative volume 0.83 below 1.5"}
 {"t": "2026-12-16T15:48:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "CCL", "m": 77, "reason": "relative volume 0.95 below 2.0"}
 {"t": "2026-12-16T15:48:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "MO", "m": 77, "reason": "relative volume 1.16 below 1.5"}
+{"t": "2026-12-16T15:49:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "URBN", "m": 78, "reason": "relative volume 0.41 below 1.5"}
+{"t": "2026-12-16T15:50:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "PYPL", "m": 79, "reason": "relative volume 1.07 below 1.5"}
+{"t": "2026-12-16T15:53:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "GME", "m": 82, "reason": "relative volume 0.46 below 1.5"}
+{"t": "2026-12-16T15:54:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "HBAN", "m": 83, "reason": "relative volume 1.24 below 2.0"}
+{"t": "2026-12-16T15:54:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "NKE", "m": 83, "reason": "relative volume 0.99 below 2.0"}
+{"t": "2026-12-16T15:57:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "AEO", "m": 86, "reason": "relative volume 0.35 below 1.5"}
+{"t": "2026-12-16T15:58:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CAG", "m": 87, "reason": "relative volume 0.89 below 1.5"}
+{"t": "2026-12-16T15:58:07+00:00", "date": "2026-12-16", "event": "signal", "setup": "PULLBACK_VWAP_V1", "symbol": "PFE", "m": 87, "ref": 25.9, "stop": 25.825, "target": 26.05, "rvol": 1.98, "why": "uptrend above VWAP, pullback touched VWAP 25.83, close above prior high, RVOL 2.0", "conditions": {"vwap": 25.829480652469854, "pattern": "close above prior high"}, "stale": false}
