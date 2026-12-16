@@ -12726,3 +12726,14 @@
 {"t": "2026-12-16T17:23:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "MO", "m": 172, "reason": "relative volume 1.44 below 1.5"}
 {"t": "2026-12-16T17:23:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "PYPL", "m": 172, "reason": "continuation breakout volume not confirmed"}
 {"t": "2026-12-16T17:25:08+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "FRVO", "m": 174, "reason": "relative volume 0.11 below 1.5"}
+{"t": "2026-12-16T17:29:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CAG", "m": 178, "reason": "relative volume 0.8 below 1.5"}
+{"t": "2026-12-16T17:29:08+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "VFC", "m": 178, "reason": "relative volume 0.88 below 1.5"}
+{"t": "2026-12-16T17:30:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "BBY", "m": 179, "reason": "relative volume 1.05 below 1.5"}
+{"t": "2026-12-16T17:30:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "BSX", "m": 179, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-16T17:30:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "GIS", "m": 179, "reason": "relative volume 1.06 below 1.5"}
+{"t": "2026-12-16T17:32:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "WFC", "m": 181, "reason": "stop too tight (0.04% < 0.25%): noise would stop it out"}
+{"t": "2026-12-16T17:34:08+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "SCHW", "m": 183, "reason": "relative volume 0.72 below 1.5"}
+{"t": "2026-12-16T17:38:07+00:00", "date": "2026-12-16", "event": "shadow_trade", "setup": "PULLBACK_VWAP_V1", "symbol": "BSX", "m": 136, "entry": 45.3853, "exit": 45.826, "risk": 0.2203, "R": 2.0, "how": "target", "mins": 51, "rvol": 2.0690449848678623, "stop": 45.165, "exit_m": 187}
+{"t": "2026-12-16T17:38:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "BEN", "m": 187, "reason": "relative volume 1.08 below 1.5"}
+{"t": "2026-12-16T17:38:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "PYPL", "m": 187, "reason": "relative volume 1.46 below 1.5"}
+{"t": "2026-12-16T17:38:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "TSN", "m": 187, "reason": "continuation breakout volume not confirmed"}

@@ -26,10 +26,10 @@
    "ORB15_V1: opening range incomplete": 107,
    "ORB15_V1: breakout bar volume not confirmed": 2,
    "ORB15_V1: opening range # outside ##": 2,
-   "PULLBACK_VWAP_V1: relative volume # below #": 44,
-   "PULLBACK_VWAP_V1: stop too tight": 11,
-   "MOMO_CONT_V1: relative volume # below #": 58,
-   "MOMO_CONT_V1: continuation breakout volume not confirmed": 4,
+   "PULLBACK_VWAP_V1: relative volume # below #": 45,
+   "PULLBACK_VWAP_V1: stop too tight": 12,
+   "MOMO_CONT_V1: relative volume # below #": 64,
+   "MOMO_CONT_V1: continuation breakout volume not confirmed": 6,
    "MOMO_CONT_V1: breakout bar closed weak": 1
   },
   "setup_state": {
@@ -449,7 +449,7 @@
       92.075,
       89.9401
      ],
-     "mc_last": 106
+     "mc_last": 119
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -480,7 +480,8 @@
      "or_sip": [
       30.1,
       29.86
-     ]
+     ],
+     "mc_last": 145
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -544,7 +545,8 @@
      "or_sip": [
       45.33,
       44.87
-     ]
+     ],
+     "mc_last": 179
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -606,7 +608,7 @@
       13.12,
       12.85
      ],
-     "mc_last": 134
+     "mc_last": 145
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -1321,7 +1323,7 @@
       30.66,
       30.0203
      ],
-     "mc_last": 155
+     "mc_last": 174
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -2708,7 +2710,7 @@
       52.79,
       52.36
      ],
-     "mc_last": 170
+     "mc_last": 181
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -2946,7 +2948,8 @@
      "or_sip": [
       89.96,
       88.73
-     ]
+     ],
+     "pb_last": 170
     },
     "MOMO_CONT_V1": {
      "or_sip": [
@@ -3198,7 +3201,7 @@
       63.38,
       62.5
      ],
-     "mc_last": 132
+     "mc_last": 144
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -3385,7 +3388,7 @@
       17.55,
       17.18
      ],
-     "mc_last": 157
+     "mc_last": 173
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -3441,7 +3444,7 @@
       73.48,
       72.67
      ],
-     "pb_last": 64
+     "pb_last": 180
     },
     "MOMO_CONT_V1": {
      "or_sip": [
@@ -3796,128 +3799,128 @@
    }
   },
   "last_m": {
-   "AA": 175,
-   "AAL": 176,
-   "AEO": 176,
-   "AFRM": 175,
-   "AG": 176,
-   "AGNC": 176,
-   "AMCR": 176,
-   "APA": 176,
-   "APLD": 176,
-   "ASTS": 176,
-   "BABA": 176,
-   "BAC": 176,
-   "BBVA": 176,
-   "BBY": 175,
-   "BEN": 175,
-   "BMY": 176,
-   "BSX": 176,
-   "BTU": 176,
-   "CAG": 174,
-   "CCL": 176,
-   "CDE": 176,
-   "CFG": 176,
-   "CHWY": 176,
-   "CIFR": 176,
-   "CLF": 176,
-   "CMCSA": 176,
-   "CNP": 176,
-   "CORZ": 175,
-   "CSX": 176,
-   "CVS": 176,
-   "D": 176,
-   "DAL": 176,
-   "DKNG": 176,
-   "DOCU": 176,
-   "DVN": 174,
-   "EPD": 176,
-   "ERIC": 169,
-   "EXC": 176,
-   "F": 176,
-   "FE": 176,
-   "FITB": 176,
-   "GIS": 176,
-   "GM": 176,
-   "GME": 176,
-   "HAL": 175,
-   "HBAN": 176,
-   "HL": 176,
-   "HOOD": 176,
-   "HPE": 176,
-   "HPQ": 176,
-   "HRL": 174,
-   "HUT": 174,
-   "ING": 176,
-   "INTC": 176,
-   "IONQ": 174,
-   "IREN": 176,
-   "ITUB": 171,
-   "IVZ": 176,
-   "JD": 174,
-   "KDP": 176,
-   "KEY": 176,
-   "KHC": 176,
-   "KMI": 176,
-   "KO": 176,
-   "KR": 175,
-   "KSS": 176,
-   "LEVI": 176,
-   "LUV": 176,
-   "LYFT": 175,
-   "M": 176,
-   "MO": 174,
-   "NCLH": 175,
-   "NEE": 176,
-   "NKE": 176,
-   "NLY": 176,
-   "NOK": 176,
-   "NU": 176,
-   "OKE": 176,
-   "ON": 176,
-   "OXY": 176,
-   "PATH": 176,
-   "PBR": 176,
-   "PCG": 176,
-   "PFE": 176,
-   "PINS": 176,
-   "PPL": 176,
-   "PYPL": 176,
-   "QBTS": 176,
-   "RF": 176,
-   "RGTI": 175,
-   "RIOT": 176,
-   "RIVN": 176,
-   "RKLB": 176,
-   "S": 176,
-   "SCHW": 176,
-   "SLB": 176,
-   "SMCI": 176,
-   "SNAP": 176,
-   "SO": 176,
-   "SOFI": 176,
-   "T": 176,
-   "TFC": 176,
-   "TSN": 176,
-   "U": 175,
-   "UBER": 176,
-   "URBN": 176,
-   "USB": 176,
-   "VALE": 172,
-   "VFC": 176,
-   "VZ": 176,
-   "WFC": 176,
-   "WULF": 176,
-   "EXK": 176,
-   "ALK": 175,
-   "FCX": 176,
-   "KGC": 176,
-   "RBLX": 176,
-   "WMB": 176,
-   "FRVO": 176,
-   "ZM": 176,
-   "ETRA": 158,
-   "BETR": 170
+   "AA": 186,
+   "AAL": 187,
+   "AEO": 187,
+   "AFRM": 186,
+   "AG": 187,
+   "AGNC": 186,
+   "AMCR": 187,
+   "APA": 187,
+   "APLD": 187,
+   "ASTS": 187,
+   "BABA": 187,
+   "BAC": 187,
+   "BBVA": 187,
+   "BBY": 187,
+   "BEN": 187,
+   "BMY": 185,
+   "BSX": 187,
+   "BTU": 186,
+   "CAG": 187,
+   "CCL": 187,
+   "CDE": 187,
+   "CFG": 187,
+   "CHWY": 187,
+   "CIFR": 186,
+   "CLF": 187,
+   "CMCSA": 187,
+   "CNP": 187,
+   "CORZ": 187,
+   "CSX": 187,
+   "CVS": 187,
+   "D": 185,
+   "DAL": 187,
+   "DKNG": 187,
+   "DOCU": 186,
+   "DVN": 187,
+   "EPD": 187,
+   "ERIC": 185,
+   "EXC": 187,
+   "F": 187,
+   "FE": 186,
+   "FITB": 187,
+   "GIS": 187,
+   "GM": 187,
+   "GME": 187,
+   "HAL": 187,
+   "HBAN": 187,
+   "HL": 187,
+   "HOOD": 187,
+   "HPE": 187,
+   "HPQ": 187,
+   "HRL": 187,
+   "HUT": 187,
+   "ING": 187,
+   "INTC": 187,
+   "IONQ": 187,
+   "IREN": 187,
+   "ITUB": 186,
+   "IVZ": 187,
+   "JD": 186,
+   "KDP": 187,
+   "KEY": 187,
+   "KHC": 187,
+   "KMI": 187,
+   "KO": 187,
+   "KR": 186,
+   "KSS": 186,
+   "LEVI": 187,
+   "LUV": 185,
+   "LYFT": 187,
+   "M": 187,
+   "MO": 187,
+   "NCLH": 187,
+   "NEE": 187,
+   "NKE": 187,
+   "NLY": 187,
+   "NOK": 187,
+   "NU": 187,
+   "OKE": 187,
+   "ON": 187,
+   "OXY": 187,
+   "PATH": 187,
+   "PBR": 187,
+   "PCG": 187,
+   "PFE": 187,
+   "PINS": 187,
+   "PPL": 187,
+   "PYPL": 187,
+   "QBTS": 187,
+   "RF": 187,
+   "RGTI": 186,
+   "RIOT": 187,
+   "RIVN": 187,
+   "RKLB": 187,
+   "S": 187,
+   "SCHW": 187,
+   "SLB": 187,
+   "SMCI": 187,
+   "SNAP": 187,
+   "SO": 187,
+   "SOFI": 187,
+   "T": 187,
+   "TFC": 187,
+   "TSN": 187,
+   "U": 186,
+   "UBER": 187,
+   "URBN": 182,
+   "USB": 187,
+   "VALE": 185,
+   "VFC": 187,
+   "VZ": 187,
+   "WFC": 187,
+   "WULF": 187,
+   "EXK": 187,
+   "ALK": 187,
+   "FCX": 187,
+   "KGC": 187,
+   "RBLX": 187,
+   "WMB": 187,
+   "FRVO": 187,
+   "ZM": 186,
+   "ETRA": 185,
+   "BETR": 185
   },
   "scanned": 173,
   "eligible": 118,
@@ -4208,19 +4211,10 @@
    "trades": []
   },
   "PULLBACK_VWAP_V1": {
-   "open": {
-    "symbol": "BSX",
-    "setup": "PULLBACK_VWAP_V1",
-    "m": 136,
-    "ref": 45.32,
-    "stop": 45.165,
-    "target": 45.63,
-    "rvol": 2.0690449848678623,
-    "why": "uptrend above VWAP, pullback touched VWAP 45.16, bullish engulfing, RVOL 2.1"
-   },
+   "open": null,
    "entries": 2,
-   "day_R": -1.2228,
-   "busy_until": 101,
+   "day_R": 0.7771999999999999,
+   "busy_until": 187,
    "trades": [
     {
      "setup": "PULLBACK_VWAP_V1",
@@ -4235,6 +4229,20 @@
      "rvol": 1.981385886569879,
      "stop": 25.825,
      "exit_m": 101
+    },
+    {
+     "setup": "PULLBACK_VWAP_V1",
+     "symbol": "BSX",
+     "m": 136,
+     "entry": 45.3853,
+     "exit": 45.826,
+     "risk": 0.2203,
+     "R": 2.0,
+     "how": "target",
+     "mins": 51,
+     "rvol": 2.0690449848678623,
+     "stop": 45.165,
+     "exit_m": 187
     }
    ]
   },
