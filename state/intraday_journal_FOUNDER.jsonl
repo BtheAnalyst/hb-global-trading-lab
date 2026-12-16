@@ -12666,3 +12666,12 @@
 {"t": "2026-12-16T16:20:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "BBY", "m": 109, "reason": "relative volume 1.09 below 1.5"}
 {"t": "2026-12-16T16:20:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "TSN", "m": 109, "reason": "relative volume 1.54 below 2.0"}
 {"t": "2026-12-16T16:21:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "M", "m": 110, "reason": "relative volume 0.62 below 1.5"}
+{"t": "2026-12-16T16:23:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "ETRA", "m": 112, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-16T16:25:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CAG", "m": 114, "reason": "relative volume 0.82 below 1.5"}
+{"t": "2026-12-16T16:26:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "KR", "m": 115, "reason": "relative volume 0.73 below 1.5"}
+{"t": "2026-12-16T16:26:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "VZ", "m": 115, "reason": "relative volume 0.95 below 1.5"}
+{"t": "2026-12-16T16:27:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "DOCU", "m": 116, "reason": "relative volume 0.6 below 1.5"}
+{"t": "2026-12-16T16:30:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "ETRA", "m": 119, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-16T16:31:06+00:00", "date": "2026-12-16", "event": "wide_dropped", "watched_before": 123, "watched_now": 123}
+{"t": "2026-12-16T16:31:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "RF", "m": 120, "reason": "relative volume 0.94 below 1.5"}
+{"t": "2026-12-16T16:32:07+00:00", "date": "2026-12-16", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "HPQ", "m": 121, "reason": "relative volume 0.68 below 1.5"}
