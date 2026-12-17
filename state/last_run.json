@@ -1,8 +1,8 @@
 {
- "at": "2026-12-17T14:08:14-05:00",
+ "at": "2026-12-17T14:49:39-05:00",
  "mode": "paper",
  "exit_code": 0,
- "problem": true,
+ "problem": false,
  "notes": [
   {
    "level": "notice",
@@ -12,7 +12,7 @@
   {
    "level": "notice",
    "title": "Quotes",
-   "message": "BIL 91.54/91.55 (0.01%); EEM 57.33/57.34 (0.02%); EFA 97.04/97.05 (0.01%); GLD 339.27/345.88 (1.93%); IWM 264.18/264.20 (0.01%); QQQ 663.93/663.98 (0.01%); SPY 716.27/716.33 (0.01%); TLT 80.69/80.70 (0.01%); VNQ 95.59/95.60 (0.01%); VTI 353.41/353.48 (0.02%)"
+   "message": "BIL 91.54/91.55 (0.01%); EEM 57.39/57.40 (0.02%); EFA 97.19/97.20 (0.01%); GLD 339.64/339.85 (0.06%); IWM 264.58/264.60 (0.01%); QQQ 664.79/664.85 (0.01%); SPY 717.12/717.30 (0.03%); TLT 80.73/80.74 (0.01%); VNQ 95.84/95.85 (0.01%); VTI 353.91/353.97 (0.02%)"
   },
   {
    "level": "notice",
@@ -22,17 +22,7 @@
   {
    "level": "notice",
    "title": "Engine pass",
-   "message": "A_vti: no orders || B_90_10: sell SPY $9.32, buy BIL $9.77 | sleeve ['SPY', 'VNQ'] -> ['VNQ'] || C_80_20: sell SPY $18.63, buy BIL $19.51 | sleeve ['SPY', 'VNQ'] -> ['VNQ'] || D_70_30: sell SPY $27.92, buy BIL $29.24 | sleeve ['SPY', 'VNQ'] -> ['VNQ'] || A_vti_vault: no orders || B_90_10_vault: sell SPY $9.32, buy BIL $9.77 | sleeve ['SPY', 'VNQ'] -> ['VNQ'] || C_80_20_vault: sell SPY $18.63, buy BIL $19.51 | sleeve ['SPY', 'VNQ'] -> ['VNQ'] || D_70_30_vault: sell SPY $27.92, buy BIL $29.24 | sleeve ['SPY', 'VNQ'] -> ['VNQ'] || FOUNDER: no orders | refused VTI: ETF allocation strategy frozen (Oct 28 directive): no new ETF orders; liquidation needs the founder's approval | sleeve ['SPY', 'VNQ'] -> ['VNQ']"
-  },
-  {
-   "level": "warning",
-   "title": "Alerts",
-   "message": "B \u00b7 90/10: daily safeguard: down -5.3% at the last close, so no new sleeve entries today (nothing sold because of it) || B \u00b7 90/10 \u00b7 Vault 70/30: daily safeguard: down -5.3% at the last close, so no new sleeve entries today (nothing sold because of it)"
-  },
-  {
-   "level": "notice",
-   "title": "Founder ETF orders frozen",
-   "message": "buy VTI"
+   "message": "A_vti: no orders | already ran today: no second decision pass || B_90_10: no orders | already ran today: no second decision pass || C_80_20: no orders | already ran today: no second decision pass || D_70_30: no orders | already ran today: no second decision pass || A_vti_vault: no orders | already ran today: no second decision pass || B_90_10_vault: no orders | already ran today: no second decision pass || C_80_20_vault: no orders | already ran today: no second decision pass || D_70_30_vault: no orders | already ran today: no second decision pass || FOUNDER: no orders | already ran today: no second decision pass"
   },
   {
    "level": "notice",
