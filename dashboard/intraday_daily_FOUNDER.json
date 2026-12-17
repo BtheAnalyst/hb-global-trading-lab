@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-17",
  "account": "FOUNDER",
  "label": "PAPER TRADING (FOUNDER account) - simulated, not real money",
  "mode": "paper",
@@ -8,7 +8,7 @@
  ],
  "scanned": 173,
  "eligible": 118,
- "signals": 3,
+ "signals": 15,
  "trades": [],
  "realized_pnl": 0,
  "settled_cash": 99.1482,
@@ -23,55 +23,55 @@
   },
   "PULLBACK_VWAP_V1": {
    "trades": 2,
-   "R": 0.669,
+   "R": 0.947,
    "detail": [
     {
      "setup": "PULLBACK_VWAP_V1",
-     "symbol": "CORZ",
-     "m": 94,
-     "entry": 10.3804,
-     "exit": 10.4511,
-     "risk": 0.0354,
-     "R": 2.0,
-     "how": "target",
-     "mins": 4,
-     "rvol": 1.576761294888478,
-     "stop": 10.345,
-     "exit_m": 98
+     "symbol": "RKLB",
+     "m": 30,
+     "entry": 57.082,
+     "exit": 56.3536,
+     "risk": 0.692,
+     "R": -1.0526,
+     "how": "bearish engulfing below VWAP",
+     "mins": 21,
+     "rvol": 2.244467999200202,
+     "stop": 56.39,
+     "exit_m": 51
     },
     {
      "setup": "PULLBACK_VWAP_V1",
-     "symbol": "ERIC",
-     "m": 198,
-     "entry": 9.9399,
-     "exit": 9.9001,
-     "risk": 0.0299,
-     "R": -1.3311,
-     "how": "stop",
-     "mins": 104,
-     "rvol": 1.6953257592509543,
-     "stop": 9.91,
-     "exit_m": 302
+     "symbol": "TFC",
+     "m": 59,
+     "entry": 41.5915,
+     "exit": 42.0546,
+     "risk": 0.2315,
+     "R": 2.0,
+     "how": "target",
+     "mins": 169,
+     "rvol": 1.845790473582419,
+     "stop": 41.36,
+     "exit_m": 228
     }
    ]
   },
   "MOMO_CONT_V1": {
    "trades": 1,
-   "R": -1.099,
+   "R": -0.291,
    "detail": [
     {
      "setup": "MOMO_CONT_V1",
-     "symbol": "CORZ",
-     "m": 103,
-     "entry": 10.5005,
-     "exit": 10.3297,
-     "risk": 0.1555,
-     "R": -1.0987,
-     "how": "stop",
-     "mins": 10,
-     "rvol": 1.5253222277027398,
-     "stop": 10.345,
-     "exit_m": 113
+     "symbol": "SLB",
+     "m": 39,
+     "entry": 43.2532,
+     "exit": 43.1168,
+     "risk": 0.4682,
+     "R": -0.2913,
+     "how": "end of day flatten (15",
+     "mins": 341,
+     "rvol": 1.963430113823845,
+     "stop": 42.785000000000004,
+     "exit_m": 380
     }
    ]
   },
@@ -82,13 +82,17 @@
   }
  },
  "rejections": {
-  "ORB15_V1: relative volume # below #": 42,
-  "ORB15_V1: opening range incomplete": 125,
-  "ORB15_V1: opening range # outside ##": 5,
-  "PULLBACK_VWAP_V1: relative volume # below #": 36,
-  "MOMO_CONT_V1: continuation breakout volume not confirmed": 1,
-  "MOMO_CONT_V1: relative volume # below #": 61,
-  "PULLBACK_VWAP_V1: stop too tight": 4
+  "ORB15_V1: opening range incomplete": 129,
+  "ORB15_V1: relative volume # below #": 75,
+  "ORB15_V1: opening range # outside ##": 8,
+  "ORB15_V1: breakout bar volume not confirmed": 4,
+  "ORB15_V1: breakout bar closed weak": 1,
+  "PULLBACK_VWAP_V1: relative volume # below #": 126,
+  "PULLBACK_VWAP_V1: stop too tight": 21,
+  "MOMO_CONT_V1: relative volume # below #": 279,
+  "MOMO_CONT_V1: breakout bar closed weak": 4,
+  "MOMO_CONT_V1: continuation breakout volume not confirmed": 26,
+  "MOMO_CONT_V1: stop too tight": 5
  },
  "halted": null,
  "kill_switch": false,
