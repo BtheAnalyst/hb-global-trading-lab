@@ -166,3 +166,25 @@
 {"t": "2026-12-03", "pid": "D_70_30_vault", "event": "pass", "sleeve": ["SPY", "VNQ"], "orders": 3, "refused": 0, "alerts": []}
 {"t": "2026-12-03", "pid": "FOUNDER", "event": "refused", "symbol": "VTI", "side": "buy", "reason": "ETF allocation strategy frozen (Oct 28 directive): no new ETF orders; liquidation needs the founder's approval"}
 {"t": "2026-12-03", "pid": "FOUNDER", "event": "pass", "sleeve": ["SPY", "VNQ"], "orders": 0, "refused": 1, "alerts": []}
+{"t": "2026-12-17", "pid": "A_vti", "event": "pass", "sleeve": [], "orders": 0, "refused": 0, "alerts": []}
+{"t": "2026-12-17", "pid": "B_90_10", "event": "fill", "symbol": "SPY", "side": "sell", "qty": 0.013017449591037674, "price": 716.27, "reason": "left the top ranks or fell below its trend", "pnl": -0.68}
+{"t": "2026-12-17", "pid": "B_90_10", "event": "fill", "symbol": "BIL", "side": "buy", "qty": 0.10667008366997933, "price": 91.55, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-17", "pid": "B_90_10", "event": "pass", "sleeve": ["VNQ"], "orders": 2, "refused": 0, "alerts": ["daily safeguard: down -5.3% at the last close, so no new sleeve entries today (nothing sold because of it)"]}
+{"t": "2026-12-17", "pid": "C_80_20", "event": "fill", "symbol": "SPY", "side": "sell", "qty": 0.02601245599445291, "price": 716.27, "reason": "left the top ranks or fell below its trend", "pnl": -1.36}
+{"t": "2026-12-17", "pid": "C_80_20", "event": "fill", "symbol": "BIL", "side": "buy", "qty": 0.2131423879179819, "price": 91.55, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-17", "pid": "C_80_20", "event": "pass", "sleeve": ["VNQ"], "orders": 2, "refused": 0, "alerts": []}
+{"t": "2026-12-17", "pid": "D_70_30", "event": "fill", "symbol": "SPY", "side": "sell", "qty": 0.03898501982829275, "price": 716.27, "reason": "left the top ranks or fell below its trend", "pnl": -2.04}
+{"t": "2026-12-17", "pid": "D_70_30", "event": "fill", "symbol": "BIL", "side": "buy", "qty": 0.31941691274400774, "price": 91.55, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-17", "pid": "D_70_30", "event": "pass", "sleeve": ["VNQ"], "orders": 2, "refused": 0, "alerts": []}
+{"t": "2026-12-17", "pid": "A_vti_vault", "event": "pass", "sleeve": [], "orders": 0, "refused": 0, "alerts": []}
+{"t": "2026-12-17", "pid": "B_90_10_vault", "event": "fill", "symbol": "SPY", "side": "sell", "qty": 0.013017449591037674, "price": 716.27, "reason": "left the top ranks or fell below its trend", "pnl": -0.68}
+{"t": "2026-12-17", "pid": "B_90_10_vault", "event": "fill", "symbol": "BIL", "side": "buy", "qty": 0.10667008366997933, "price": 91.55, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-17", "pid": "B_90_10_vault", "event": "pass", "sleeve": ["VNQ"], "orders": 2, "refused": 0, "alerts": ["daily safeguard: down -5.3% at the last close, so no new sleeve entries today (nothing sold because of it)"]}
+{"t": "2026-12-17", "pid": "C_80_20_vault", "event": "fill", "symbol": "SPY", "side": "sell", "qty": 0.02601245599445291, "price": 716.27, "reason": "left the top ranks or fell below its trend", "pnl": -1.36}
+{"t": "2026-12-17", "pid": "C_80_20_vault", "event": "fill", "symbol": "BIL", "side": "buy", "qty": 0.2131423879179819, "price": 91.55, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-17", "pid": "C_80_20_vault", "event": "pass", "sleeve": ["VNQ"], "orders": 2, "refused": 0, "alerts": []}
+{"t": "2026-12-17", "pid": "D_70_30_vault", "event": "fill", "symbol": "SPY", "side": "sell", "qty": 0.03898501982829275, "price": 716.27, "reason": "left the top ranks or fell below its trend", "pnl": -2.04}
+{"t": "2026-12-17", "pid": "D_70_30_vault", "event": "fill", "symbol": "BIL", "side": "buy", "qty": 0.31941691274400774, "price": 91.55, "reason": "invest cash toward target", "pnl": null}
+{"t": "2026-12-17", "pid": "D_70_30_vault", "event": "pass", "sleeve": ["VNQ"], "orders": 2, "refused": 0, "alerts": []}
+{"t": "2026-12-17", "pid": "FOUNDER", "event": "refused", "symbol": "VTI", "side": "buy", "reason": "ETF allocation strategy frozen (Oct 28 directive): no new ETF orders; liquidation needs the founder's approval"}
+{"t": "2026-12-17", "pid": "FOUNDER", "event": "pass", "sleeve": ["VNQ"], "orders": 0, "refused": 1, "alerts": []}
