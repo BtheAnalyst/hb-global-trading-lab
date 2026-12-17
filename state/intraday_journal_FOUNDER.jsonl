@@ -13470,3 +13470,8 @@
 {"t": "2026-12-17T19:15:07+00:00", "date": "2026-12-17", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CNP", "m": 284, "reason": "relative volume 1.09 below 1.5"}
 {"t": "2026-12-17T19:15:07+00:00", "date": "2026-12-17", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "D", "m": 284, "reason": "relative volume 1.4 below 1.5"}
 {"t": "2026-12-17T19:19:07+00:00", "date": "2026-12-17", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "EXC", "m": 288, "reason": "relative volume 0.99 below 1.5"}
+{"t": "2026-12-17T19:25:07+00:00", "date": "2026-12-17", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "NEE", "m": 294, "reason": "relative volume 1.38 below 1.5"}
+{"t": "2026-12-17T19:26:07+00:00", "date": "2026-12-17", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "KR", "m": 295, "reason": "stop too tight (0.04% < 0.25%): noise would stop it out"}
+{"t": "2026-12-17T19:28:07+00:00", "date": "2026-12-17", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "OXY", "m": 297, "reason": "relative volume 0.87 below 1.5"}
+{"t": "2026-12-17T19:30:07+00:00", "date": "2026-12-17", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "PPL", "m": 299, "reason": "relative volume 1.02 below 1.5"}
+{"t": "2026-12-17T19:31:07+00:00", "date": "2026-12-17", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "GIS", "m": 300, "reason": "relative volume 1.47 below 1.5"}
