@@ -13475,3 +13475,4 @@
 {"t": "2026-12-17T19:28:07+00:00", "date": "2026-12-17", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "OXY", "m": 297, "reason": "relative volume 0.87 below 1.5"}
 {"t": "2026-12-17T19:30:07+00:00", "date": "2026-12-17", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "PPL", "m": 299, "reason": "relative volume 1.02 below 1.5"}
 {"t": "2026-12-17T19:31:07+00:00", "date": "2026-12-17", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "GIS", "m": 300, "reason": "relative volume 1.47 below 1.5"}
+{"t": "2026-12-17T20:51:07+00:00", "date": "2026-12-17", "event": "shadow_trade", "setup": "MOMO_CONT_V1", "symbol": "SLB", "m": 39, "entry": 43.2532, "exit": 43.1168, "risk": 0.4682, "R": -0.2913, "how": "end of day flatten (15", "mins": 341, "rvol": 1.963430113823845, "stop": 42.785000000000004, "exit_m": 380}
