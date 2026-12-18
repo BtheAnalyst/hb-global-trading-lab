@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T14:49:39-05:00",
+ "at": "2026-12-18T14:03:10-05:00",
  "mode": "paper",
  "exit_code": 0,
  "problem": false,
@@ -7,12 +7,12 @@
   {
    "level": "notice",
    "title": "Data",
-   "message": "433 completed daily bars per ETF through 2026-12-16 (previous session 2026-12-16); missing values in last row: 0; ETFs not fractionable: none; refused by allowlist checks: none"
+   "message": "433 completed daily bars per ETF through 2026-12-17 (previous session 2026-12-17); missing values in last row: 0; ETFs not fractionable: none; refused by allowlist checks: none"
   },
   {
    "level": "notice",
    "title": "Quotes",
-   "message": "BIL 91.54/91.55 (0.01%); EEM 57.39/57.40 (0.02%); EFA 97.19/97.20 (0.01%); GLD 339.64/339.85 (0.06%); IWM 264.58/264.60 (0.01%); QQQ 664.79/664.85 (0.01%); SPY 717.12/717.30 (0.03%); TLT 80.73/80.74 (0.01%); VNQ 95.84/95.85 (0.01%); VTI 353.91/353.97 (0.02%)"
+   "message": "BIL 91.57/91.58 (0.01%); EEM 57.23/57.24 (0.02%); EFA 97.88/97.89 (0.01%); GLD 334.95/335.03 (0.02%); IWM 266.97/266.98 (0.00%); QQQ 676.52/676.59 (0.01%); SPY 726.70/726.74 (0.01%); TLT 80.33/80.34 (0.01%); VNQ 96.52/96.53 (0.01%); VTI 359.59/359.63 (0.01%)"
   },
   {
    "level": "notice",
@@ -22,7 +22,12 @@
   {
    "level": "notice",
    "title": "Engine pass",
-   "message": "A_vti: no orders | already ran today: no second decision pass || B_90_10: no orders | already ran today: no second decision pass || C_80_20: no orders | already ran today: no second decision pass || D_70_30: no orders | already ran today: no second decision pass || A_vti_vault: no orders | already ran today: no second decision pass || B_90_10_vault: no orders | already ran today: no second decision pass || C_80_20_vault: no orders | already ran today: no second decision pass || D_70_30_vault: no orders | already ran today: no second decision pass || FOUNDER: no orders | already ran today: no second decision pass"
+   "message": "A_vti: no orders || B_90_10: buy BIL $4.58, buy VNQ $4.21 || C_80_20: buy BIL $9.22, buy VNQ $8.47 || D_70_30: buy BIL $13.92, buy VNQ $12.77, buy VTI $1.24 || A_vti_vault: no orders || B_90_10_vault: buy BIL $4.58, buy VNQ $4.21 || C_80_20_vault: buy BIL $9.22, buy VNQ $8.47 || D_70_30_vault: buy BIL $13.92, buy VNQ $12.77, buy VTI $1.24 || FOUNDER: no orders | refused VTI: ETF allocation strategy frozen (Oct 28 directive): no new ETF orders; liquidation needs the founder's approval"
+  },
+  {
+   "level": "notice",
+   "title": "Founder ETF orders frozen",
+   "message": "buy VTI"
   },
   {
    "level": "notice",
