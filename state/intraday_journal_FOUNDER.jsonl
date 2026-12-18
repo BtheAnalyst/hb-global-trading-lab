@@ -14032,3 +14032,35 @@
 {"t": "2026-12-18T16:53:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "TSN", "m": 142, "reason": "relative volume 1.16 below 1.5"}
 {"t": "2026-12-18T16:54:07+00:00", "date": "2026-12-18", "event": "signal", "setup": "MOMO_CONT_V1", "symbol": "BTU", "m": 143, "ref": 15.565, "stop": 15.45, "target": 15.795, "rvol": 2.95, "why": "up 5.8% from open, 10-bar base 15.46-15.55 above VWAP, breakout close 15.56, RVOL 2.9", "conditions": {"base_high": 15.55, "base_low": 15.46, "move": 0.0578}, "stale": false}
 {"t": "2026-12-18T16:54:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CORZ", "m": 143, "reason": "relative volume 1.34 below 1.5"}
+{"t": "2026-12-18T16:55:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CLF", "m": 144, "reason": "relative volume 0.66 below 1.5"}
+{"t": "2026-12-18T16:55:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "DVN", "m": 144, "reason": "relative volume 0.66 below 1.5"}
+{"t": "2026-12-18T16:55:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "KMI", "m": 144, "reason": "relative volume 0.9 below 1.5"}
+{"t": "2026-12-18T16:55:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "SLB", "m": 144, "reason": "relative volume 0.71 below 1.5"}
+{"t": "2026-12-18T16:56:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "BSX", "m": 145, "reason": "relative volume 0.65 below 1.5"}
+{"t": "2026-12-18T16:59:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CSX", "m": 148, "reason": "relative volume 0.91 below 1.5"}
+{"t": "2026-12-18T16:59:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "HAL", "m": 148, "reason": "relative volume 0.94 below 1.5"}
+{"t": "2026-12-18T17:00:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "DKNG", "m": 149, "reason": "relative volume 0.92 below 1.5"}
+{"t": "2026-12-18T17:00:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "OKE", "m": 149, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-18T17:00:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "ON", "m": 149, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-18T17:01:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "BB", "m": 150, "reason": "relative volume 0.31 below 1.5"}
+{"t": "2026-12-18T17:02:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "DAL", "m": 151, "reason": "stop too tight (0.20% < 0.25%): noise would stop it out"}
+{"t": "2026-12-18T17:02:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "GM", "m": 151, "reason": "stop too tight (0.12% < 0.25%): noise would stop it out"}
+{"t": "2026-12-18T17:02:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "HOOD", "m": 151, "reason": "relative volume 0.78 below 1.5"}
+{"t": "2026-12-18T17:02:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "HPE", "m": 151, "reason": "relative volume 0.41 below 1.5"}
+{"t": "2026-12-18T17:03:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "ASTS", "m": 152, "reason": "relative volume 1.08 below 1.5"}
+{"t": "2026-12-18T17:03:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "FITB", "m": 152, "reason": "relative volume 0.41 below 1.5"}
+{"t": "2026-12-18T17:03:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "IONQ", "m": 152, "reason": "relative volume 1.2 below 1.5"}
+{"t": "2026-12-18T17:03:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "U", "m": 152, "reason": "relative volume 0.82 below 1.5"}
+{"t": "2026-12-18T17:03:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "WMB", "m": 152, "reason": "relative volume 0.55 below 1.5"}
+{"t": "2026-12-18T17:04:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "HPQ", "m": 153, "reason": "relative volume 0.42 below 1.5"}
+{"t": "2026-12-18T17:04:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "NOK", "m": 153, "reason": "relative volume 1.41 below 1.5"}
+{"t": "2026-12-18T17:04:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "NU", "m": 153, "reason": "relative volume 0.52 below 1.5"}
+{"t": "2026-12-18T17:04:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "SMCI", "m": 153, "reason": "relative volume 0.52 below 1.5"}
+{"t": "2026-12-18T17:04:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "WFC", "m": 153, "reason": "relative volume 1.28 below 1.5"}
+{"t": "2026-12-18T17:04:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "WULF", "m": 153, "reason": "relative volume 0.4 below 1.5"}
+{"t": "2026-12-18T17:05:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "AAL", "m": 154, "reason": "relative volume 0.87 below 1.5"}
+{"t": "2026-12-18T17:05:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "FCX", "m": 154, "reason": "relative volume 1.08 below 1.5"}
+{"t": "2026-12-18T17:05:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "IREN", "m": 154, "reason": "relative volume 1.08 below 1.5"}
+{"t": "2026-12-18T17:05:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "RGTI", "m": 154, "reason": "relative volume 0.74 below 1.5"}
+{"t": "2026-12-18T17:05:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "RIOT", "m": 154, "reason": "relative volume 0.52 below 1.5"}
+{"t": "2026-12-18T17:05:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "USB", "m": 154, "reason": "relative volume 0.56 below 1.5"}
