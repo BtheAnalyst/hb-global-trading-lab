@@ -20,17 +20,17 @@
   "realized": 0.0,
   "errors": 0,
   "halted": null,
-  "signals": 16,
+  "signals": 17,
   "rejections": {
    "ORB15_V1: relative volume # below #": 85,
    "ORB15_V1: opening range incomplete": 97,
    "ORB15_V1: breakout bar volume not confirmed": 5,
    "ORB15_V1: opening range # outside ##": 16,
    "PULLBACK_VWAP_V1: relative volume # below #": 73,
-   "MOMO_CONT_V1: relative volume # below #": 301,
+   "MOMO_CONT_V1: relative volume # below #": 317,
    "PULLBACK_VWAP_V1: stop too tight": 5,
-   "MOMO_CONT_V1: continuation breakout volume not confirmed": 29,
-   "MOMO_CONT_V1: stop too tight": 3,
+   "MOMO_CONT_V1: continuation breakout volume not confirmed": 31,
+   "MOMO_CONT_V1: stop too tight": 4,
    "MOMO_CONT_V1: breakout bar closed weak": 1
   },
   "setup_state": {
@@ -54,7 +54,7 @@
       12.2,
       11.97
      ],
-     "mc_last": 155
+     "mc_last": 167
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -278,7 +278,7 @@
       11.9881,
       11.19
      ],
-     "mc_last": 155
+     "mc_last": 177
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -311,7 +311,7 @@
       26.29,
       25.19
      ],
-     "mc_last": 158
+     "mc_last": 184
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -566,7 +566,7 @@
       15.15,
       14.7
      ],
-     "mc_last": 114
+     "mc_last": 141
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -824,7 +824,7 @@
       5.2,
       4.94
      ],
-     "mc_last": 121
+     "mc_last": 144
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -920,7 +920,7 @@
       11.865,
       11.0
      ],
-     "mc_last": 158
+     "mc_last": 180
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -1017,7 +1017,7 @@
       64.91,
       64.45
      ],
-     "mc_last": 124
+     "mc_last": 157
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -1049,7 +1049,7 @@
       80.54,
       79.7
      ],
-     "mc_last": 163
+     "mc_last": 178
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -1145,7 +1145,7 @@
       40.57,
       39.98
      ],
-     "mc_last": 142
+     "mc_last": 178
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -1402,7 +1402,7 @@
       84.965,
       82.06
      ],
-     "mc_last": 150
+     "mc_last": 185
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -1563,7 +1563,7 @@
       72.835,
       70.77
      ],
-     "mc_last": 162
+     "mc_last": 185
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -1788,7 +1788,7 @@
       35.02,
       32.0
      ],
-     "mc_last": 162
+     "mc_last": 184
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -1821,7 +1821,7 @@
       13.56,
       12.87
      ],
-     "mc_last": 154
+     "mc_last": 184
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -2204,7 +2204,7 @@
       41.92,
       41.1101
      ],
-     "mc_last": 95
+     "mc_last": 111
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -2844,7 +2844,7 @@
       71.78,
       70.4001
      ],
-     "mc_last": 171
+     "mc_last": 187
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -3005,7 +3005,7 @@
       57.89,
       55.19
      ],
-     "mc_last": 151
+     "mc_last": 170
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -3328,7 +3328,7 @@
       48.668,
       47.095
      ],
-     "mc_last": 156
+     "mc_last": 167
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -3457,7 +3457,7 @@
       18.33,
       17.955
      ],
-     "mc_last": 159
+     "mc_last": 171
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -3490,7 +3490,7 @@
       49.2,
       48.55
      ],
-     "mc_last": 135
+     "mc_last": 178
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -3588,7 +3588,7 @@
       10.72,
       10.04
      ],
-     "mc_last": 151
+     "mc_last": 182
     },
     "GAPGO_PB_V1": {
      "or_sip": [
@@ -3902,126 +3902,126 @@
    }
   },
   "last_m": {
-   "AAL": 179,
-   "AEO": 178,
-   "AFRM": 179,
-   "AG": 179,
-   "AGNC": 176,
-   "ALK": 179,
-   "AMCR": 179,
-   "APLD": 179,
-   "ASTS": 179,
-   "BABA": 179,
-   "BAC": 179,
-   "BBVA": 178,
-   "BBY": 179,
-   "BEN": 178,
-   "BMY": 179,
-   "BSX": 179,
-   "BTU": 174,
-   "CAG": 179,
-   "CCL": 179,
-   "CDE": 179,
-   "CFG": 179,
-   "CHWY": 179,
-   "CIFR": 179,
-   "CLF": 179,
-   "CLSK": 179,
-   "CMCSA": 179,
-   "CNP": 179,
-   "CORZ": 179,
-   "CSX": 179,
-   "CVS": 179,
-   "D": 179,
-   "DAL": 179,
-   "DKNG": 179,
-   "DOCU": 178,
-   "DVN": 179,
-   "EPD": 179,
-   "ERIC": 179,
-   "EXC": 178,
-   "F": 179,
-   "FCX": 179,
-   "FITB": 179,
-   "GIS": 179,
-   "GM": 179,
-   "GME": 179,
-   "HAL": 178,
-   "HBAN": 179,
-   "HL": 179,
-   "HOOD": 179,
-   "HPE": 179,
-   "HPQ": 179,
-   "HRL": 178,
-   "HUT": 178,
-   "ING": 179,
-   "INTC": 179,
-   "IONQ": 179,
-   "IREN": 179,
-   "ITUB": 175,
-   "IVZ": 179,
-   "JD": 179,
-   "KDP": 179,
-   "KEY": 178,
-   "KGC": 179,
-   "KHC": 179,
-   "KMI": 179,
-   "KO": 179,
-   "KR": 179,
-   "LEVI": 178,
-   "LUV": 179,
-   "LYFT": 179,
-   "M": 179,
-   "MO": 178,
-   "NCLH": 179,
-   "NEE": 179,
-   "NKE": 179,
-   "NLY": 179,
-   "NOK": 179,
-   "NU": 179,
-   "OKE": 179,
-   "ON": 179,
-   "OXY": 179,
-   "PATH": 179,
-   "PBR": 179,
-   "PCG": 178,
-   "PINS": 179,
-   "PPL": 179,
-   "PYPL": 179,
-   "QBTS": 179,
-   "RBLX": 179,
-   "RF": 179,
-   "RGTI": 179,
-   "RIOT": 179,
-   "RIVN": 179,
-   "RKLB": 179,
-   "S": 179,
-   "SCHW": 179,
-   "SLB": 179,
-   "SMCI": 179,
-   "SNAP": 179,
-   "SO": 179,
-   "SOFI": 179,
-   "T": 179,
-   "TSN": 179,
-   "U": 179,
-   "UBER": 179,
-   "USB": 178,
-   "VALE": 179,
-   "VFC": 179,
-   "VZ": 179,
-   "WFC": 179,
-   "WMB": 179,
-   "WULF": 178,
-   "ZM": 178,
-   "AA": 179,
-   "APA": 178,
-   "FE": 179,
-   "PFE": 179,
-   "TFC": 179,
-   "KSS": 179,
+   "AAL": 189,
+   "AEO": 190,
+   "AFRM": 190,
+   "AG": 190,
+   "AGNC": 190,
+   "ALK": 190,
+   "AMCR": 190,
+   "APLD": 190,
+   "ASTS": 190,
+   "BABA": 190,
+   "BAC": 190,
+   "BBVA": 190,
+   "BBY": 190,
+   "BEN": 189,
+   "BMY": 190,
+   "BSX": 190,
+   "BTU": 190,
+   "CAG": 189,
+   "CCL": 190,
+   "CDE": 190,
+   "CFG": 190,
+   "CHWY": 190,
+   "CIFR": 190,
+   "CLF": 190,
+   "CLSK": 188,
+   "CMCSA": 190,
+   "CNP": 187,
+   "CORZ": 190,
+   "CSX": 190,
+   "CVS": 190,
+   "D": 190,
+   "DAL": 190,
+   "DKNG": 190,
+   "DOCU": 188,
+   "DVN": 190,
+   "EPD": 190,
+   "ERIC": 187,
+   "EXC": 190,
+   "F": 190,
+   "FCX": 190,
+   "FITB": 190,
+   "GIS": 190,
+   "GM": 190,
+   "GME": 190,
+   "HAL": 190,
+   "HBAN": 190,
+   "HL": 189,
+   "HOOD": 190,
+   "HPE": 190,
+   "HPQ": 190,
+   "HRL": 190,
+   "HUT": 190,
+   "ING": 190,
+   "INTC": 190,
+   "IONQ": 190,
+   "IREN": 190,
+   "ITUB": 189,
+   "IVZ": 190,
+   "JD": 190,
+   "KDP": 190,
+   "KEY": 190,
+   "KGC": 190,
+   "KHC": 190,
+   "KMI": 190,
+   "KO": 190,
+   "KR": 190,
+   "LEVI": 190,
+   "LUV": 189,
+   "LYFT": 190,
+   "M": 190,
+   "MO": 190,
+   "NCLH": 190,
+   "NEE": 190,
+   "NKE": 190,
+   "NLY": 190,
+   "NOK": 190,
+   "NU": 190,
+   "OKE": 190,
+   "ON": 190,
+   "OXY": 190,
+   "PATH": 190,
+   "PBR": 190,
+   "PCG": 190,
+   "PINS": 190,
+   "PPL": 189,
+   "PYPL": 190,
+   "QBTS": 190,
+   "RBLX": 190,
+   "RF": 190,
+   "RGTI": 190,
+   "RIOT": 190,
+   "RIVN": 190,
+   "RKLB": 190,
+   "S": 190,
+   "SCHW": 190,
+   "SLB": 190,
+   "SMCI": 190,
+   "SNAP": 190,
+   "SO": 189,
+   "SOFI": 190,
+   "T": 190,
+   "TSN": 190,
+   "U": 190,
+   "UBER": 190,
+   "USB": 189,
+   "VALE": 190,
+   "VFC": 190,
+   "VZ": 190,
+   "WFC": 190,
+   "WMB": 190,
+   "WULF": 190,
+   "ZM": 189,
+   "AA": 190,
+   "APA": 190,
+   "FE": 190,
+   "PFE": 190,
+   "TFC": 190,
+   "KSS": 190,
    "MEI": 179,
-   "URBN": 178,
+   "URBN": 190,
    "BB": 179
   },
   "scanned": 173,
