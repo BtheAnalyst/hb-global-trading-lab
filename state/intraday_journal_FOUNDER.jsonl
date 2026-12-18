@@ -14344,3 +14344,4 @@
 {"t": "2026-12-18T19:19:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "PPL", "m": 288, "reason": "relative volume 0.99 below 1.5"}
 {"t": "2026-12-18T19:23:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "WFC", "m": 292, "reason": "relative volume 1.21 below 1.5"}
 {"t": "2026-12-18T19:24:07+00:00", "date": "2026-12-18", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "UBER", "m": 293, "reason": "relative volume 0.78 below 1.5"}
+{"t": "2026-12-18T20:51:07+00:00", "date": "2026-12-18", "event": "shadow_trade", "setup": "MOMO_CONT_V1", "symbol": "CCL", "m": 65, "entry": 31.4814, "exit": 31.5035, "risk": 0.3164, "R": 0.0696, "how": "end of day flatten (15", "mins": 315, "rvol": 3.1989552443780336, "stop": 31.165, "exit_m": 380}
