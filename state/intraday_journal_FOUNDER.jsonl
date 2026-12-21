@@ -14678,3 +14678,12 @@
 {"t": "2026-12-21T18:57:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "F", "m": 266, "reason": "relative volume 1.16 below 1.5"}
 {"t": "2026-12-21T18:58:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "AA", "m": 267, "reason": "relative volume 0.92 below 1.5"}
 {"t": "2026-12-21T18:58:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CDE", "m": 267, "reason": "relative volume 1.03 below 1.5"}
+{"t": "2026-12-21T18:59:07+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "T", "m": 268, "reason": "relative volume 0.83 below 1.5"}
+{"t": "2026-12-21T18:59:07+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "VALE", "m": 268, "reason": "relative volume 0.46 below 1.5"}
+{"t": "2026-12-21T19:00:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CLF", "m": 269, "reason": "relative volume 1.47 below 1.5"}
+{"t": "2026-12-21T19:00:07+00:00", "date": "2026-12-21", "event": "signal", "setup": "MOMO_CONT_V1", "symbol": "RIVN", "m": 269, "ref": 13.71, "stop": 13.635, "target": 13.86, "rvol": 1.76, "why": "up 7.5% from open, 10-bar base 13.64-13.70 above VWAP, breakout close 13.71, RVOL 1.8", "conditions": {"base_high": 13.695, "base_low": 13.645, "move": 0.0745}, "stale": false}
+{"t": "2026-12-21T19:04:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CFG", "m": 273, "reason": "relative volume 0.71 below 1.5"}
+{"t": "2026-12-21T19:04:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "D", "m": 273, "reason": "relative volume 0.56 below 1.5"}
+{"t": "2026-12-21T19:04:07+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "VZ", "m": 273, "reason": "relative volume 0.79 below 1.5"}
+{"t": "2026-12-21T19:06:07+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "NEE", "m": 275, "reason": "relative volume 0.8 below 1.5"}
+{"t": "2026-12-21T19:08:07+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "KO", "m": 277, "reason": "relative volume 0.74 below 1.5"}
