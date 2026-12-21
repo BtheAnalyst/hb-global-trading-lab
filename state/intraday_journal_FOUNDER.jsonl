@@ -14574,3 +14574,9 @@
 {"t": "2026-12-21T16:58:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "APA", "m": 147, "reason": "relative volume 0.84 below 1.5"}
 {"t": "2026-12-21T17:03:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "DKNG", "m": 152, "reason": "relative volume 0.53 below 1.5"}
 {"t": "2026-12-21T17:04:07+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "U", "m": 153, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-21T17:08:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "AG", "m": 157, "reason": "relative volume 1.2 below 1.5"}
+{"t": "2026-12-21T17:08:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CLF", "m": 157, "reason": "relative volume 1.41 below 1.5"}
+{"t": "2026-12-21T17:09:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "BMY", "m": 158, "reason": "relative volume 0.85 below 1.5"}
+{"t": "2026-12-21T17:10:06+00:00", "date": "2026-12-21", "event": "signal", "setup": "MOMO_CONT_V1", "symbol": "RBLX", "m": 159, "ref": 78.77, "stop": 78.24, "target": 79.83, "rvol": 2.49, "why": "up 7.9% from open, 10-bar base 78.25-78.65 above VWAP, breakout close 78.77, RVOL 2.5", "conditions": {"base_high": 78.65, "base_low": 78.25, "move": 0.0787}, "stale": false}
+{"t": "2026-12-21T17:15:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "EPD", "m": 164, "reason": "relative volume 1.46 below 1.5"}
+{"t": "2026-12-21T17:16:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "DKNG", "m": 165, "reason": "relative volume 0.51 below 1.5"}
