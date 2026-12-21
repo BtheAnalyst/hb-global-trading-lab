@@ -14532,3 +14532,10 @@
 {"t": "2026-12-21T16:07:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "AGNC", "m": 96, "reason": "relative volume 0.7 below 2.0"}
 {"t": "2026-12-21T16:09:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "BAC", "m": 98, "reason": "relative volume 0.97 below 1.5"}
 {"t": "2026-12-21T16:09:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "BBVA", "m": 98, "reason": "relative volume 0.91 below 2.0"}
+{"t": "2026-12-21T16:12:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "BMY", "m": 101, "reason": "relative volume 0.73 below 1.5"}
+{"t": "2026-12-21T16:13:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "AA", "m": 102, "reason": "relative volume 0.98 below 1.5"}
+{"t": "2026-12-21T16:13:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "EXC", "m": 102, "reason": "relative volume 0.79 below 2.0"}
+{"t": "2026-12-21T16:15:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "PATH", "m": 104, "reason": "relative volume 0.47 below 1.5"}
+{"t": "2026-12-21T16:17:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CSX", "m": 106, "reason": "relative volume 1.1 below 1.5"}
+{"t": "2026-12-21T16:17:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "INTC", "m": 106, "reason": "relative volume 0.8 below 1.5"}
+{"t": "2026-12-21T16:20:06+00:00", "date": "2026-12-21", "event": "signal", "setup": "MOMO_CONT_V1", "symbol": "RBLX", "m": 109, "ref": 77.87, "stop": 77.42, "target": 78.77, "rvol": 2.45, "why": "up 6.5% from open, 10-bar base 77.43-77.66 above VWAP, breakout close 77.87, RVOL 2.4", "conditions": {"base_high": 77.66, "base_low": 77.43, "move": 0.0651}, "stale": false}
