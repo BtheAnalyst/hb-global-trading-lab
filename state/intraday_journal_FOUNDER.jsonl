@@ -14692,3 +14692,4 @@
 {"t": "2026-12-21T19:22:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "AMCR", "m": 291, "reason": "relative volume 1.11 below 1.5"}
 {"t": "2026-12-21T19:24:07+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "M", "m": 293, "reason": "relative volume 1.16 below 1.5"}
 {"t": "2026-12-21T19:28:06+00:00", "date": "2026-12-21", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CCL", "m": 297, "reason": "relative volume 0.72 below 1.5"}
+{"t": "2026-12-21T19:49:06+00:00", "date": "2026-12-21", "event": "shadow_trade", "setup": "MOMO_CONT_V1", "symbol": "U", "m": 122, "entry": 54.6446, "exit": 54.0759, "risk": 0.5146, "R": -1.1052, "how": "stop", "mins": 196, "rvol": 3.3320650398839007, "stop": 54.13, "exit_m": 318}
