@@ -1,13 +1,38 @@
 {
- "at": "2026-12-21T17:40:30-05:00",
+ "at": "2026-12-22T15:27:46-05:00",
  "mode": "paper",
  "exit_code": 0,
  "problem": false,
  "notes": [
   {
    "level": "notice",
-   "title": "Market closed",
-   "message": "the market is not open right now: no orders, nothing changed"
+   "title": "Data",
+   "message": "433 completed daily bars per ETF through 2026-12-21 (previous session 2026-12-21); missing values in last row: 0; ETFs not fractionable: none; refused by allowlist checks: none"
+  },
+  {
+   "level": "notice",
+   "title": "Quotes",
+   "message": "BIL 91.27/91.28 (0.01%); EEM 56.59/56.60 (0.02%); EFA 98.99/99.00 (0.01%); GLD 324.87/331.19 (1.93%); IWM 265.52/265.54 (0.01%); QQQ 667.50/667.53 (0.00%); SPY 727.55/727.60 (0.01%); TLT 79.88/79.89 (0.01%); VNQ 95.99/96.00 (0.01%); VTI 358.70/358.74 (0.01%)"
+  },
+  {
+   "level": "notice",
+   "title": "Paper account (not the Founder's capital)",
+   "message": "Alpaca paper cash $99,999.12, buying power $99,999.12, status ACTIVE. The bot sizes orders only from the Founder's own books; this balance is never used."
+  },
+  {
+   "level": "notice",
+   "title": "Engine pass",
+   "message": "A_vti: no orders || B_90_10: no orders || C_80_20: no orders || D_70_30: no orders || A_vti_vault: no orders || B_90_10_vault: no orders || C_80_20_vault: no orders || D_70_30_vault: no orders || FOUNDER: no orders | refused VTI: ETF allocation strategy frozen (Oct 28 directive): no new ETF orders; liquidation needs the founder's approval"
+  },
+  {
+   "level": "notice",
+   "title": "Founder ETF orders frozen",
+   "message": "buy VTI"
+  },
+  {
+   "level": "notice",
+   "title": "Reconciliation",
+   "message": "clean | broker positions none | Founder books: positions none, settled cash $200.12, contributed $300.00"
   }
  ]
 }
