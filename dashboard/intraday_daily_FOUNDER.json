@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "account": "FOUNDER",
  "label": "PAPER TRADING (FOUNDER account) - simulated, not real money",
  "mode": "paper",
@@ -7,8 +7,8 @@
   "ORB15_V1"
  ],
  "scanned": 173,
- "eligible": 121,
- "signals": 15,
+ "eligible": 120,
+ "signals": 0,
  "trades": [],
  "realized_pnl": 0,
  "settled_cash": 99.1482,
@@ -22,58 +22,14 @@
    "detail": []
   },
   "PULLBACK_VWAP_V1": {
-   "trades": 1,
-   "R": -1.31,
-   "detail": [
-    {
-     "setup": "PULLBACK_VWAP_V1",
-     "symbol": "TSN",
-     "m": 59,
-     "entry": 63.1431,
-     "exit": 62.8771,
-     "risk": 0.2031,
-     "R": -1.3099,
-     "how": "stop",
-     "mins": 2,
-     "rvol": 1.617401419793593,
-     "stop": 62.940000000000005,
-     "exit_m": 61
-    }
-   ]
+   "trades": 0,
+   "R": 0,
+   "detail": []
   },
   "MOMO_CONT_V1": {
-   "trades": 2,
-   "R": 0.895,
-   "detail": [
-    {
-     "setup": "MOMO_CONT_V1",
-     "symbol": "RIVN",
-     "m": 39,
-     "entry": 13.3333,
-     "exit": 13.56,
-     "risk": 0.1133,
-     "R": 2.0,
-     "how": "target",
-     "mins": 79,
-     "rvol": 2.0317895842048705,
-     "stop": 13.22,
-     "exit_m": 118
-    },
-    {
-     "setup": "MOMO_CONT_V1",
-     "symbol": "U",
-     "m": 122,
-     "entry": 54.6446,
-     "exit": 54.0759,
-     "risk": 0.5146,
-     "R": -1.1052,
-     "how": "stop",
-     "mins": 196,
-     "rvol": 3.3320650398839007,
-     "stop": 54.13,
-     "exit_m": 318
-    }
-   ]
+   "trades": 0,
+   "R": 0,
+   "detail": []
   },
   "GAPGO_PB_V1": {
    "trades": 0,
@@ -82,15 +38,12 @@
   }
  },
  "rejections": {
-  "ORB15_V1: relative volume # below #": 51,
-  "ORB15_V1: opening range incomplete": 55,
+  "ORB15_V1: relative volume # below #": 48,
+  "ORB15_V1: opening range incomplete": 51,
   "ORB15_V1: opening range # outside ##": 4,
-  "ORB15_V1: breakout bar volume not confirmed": 4,
-  "PULLBACK_VWAP_V1: relative volume # below #": 68,
-  "MOMO_CONT_V1: relative volume # below #": 98,
-  "MOMO_CONT_V1: continuation breakout volume not confirmed": 26,
-  "PULLBACK_VWAP_V1: stop too tight": 2,
-  "MOMO_CONT_V1: breakout bar closed weak": 4
+  "PULLBACK_VWAP_V1: relative volume # below #": 93,
+  "MOMO_CONT_V1: relative volume # below #": 35,
+  "PULLBACK_VWAP_V1: stop too tight": 1
  },
  "halted": null,
  "kill_switch": false,
