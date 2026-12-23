@@ -15189,3 +15189,12 @@
 {"t": "2026-12-23T16:19:07+00:00", "date": "2026-12-23", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "DVN", "m": 108, "reason": "relative volume 0.36 below 1.5"}
 {"t": "2026-12-23T16:20:07+00:00", "date": "2026-12-23", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "APLD", "m": 109, "reason": "relative volume 0.56 below 1.5"}
 {"t": "2026-12-23T16:20:07+00:00", "date": "2026-12-23", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "BSX", "m": 109, "reason": "relative volume 0.48 below 2.0"}
+{"t": "2026-12-23T16:25:07+00:00", "date": "2026-12-23", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "UBER", "m": 114, "reason": "relative volume 0.62 below 1.5"}
+{"t": "2026-12-23T16:27:07+00:00", "date": "2026-12-23", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "EPD", "m": 116, "reason": "relative volume 0.95 below 1.5"}
+{"t": "2026-12-23T16:27:07+00:00", "date": "2026-12-23", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "KO", "m": 116, "reason": "relative volume 0.3 below 1.5"}
+{"t": "2026-12-23T16:28:07+00:00", "date": "2026-12-23", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "USAR", "m": 117, "reason": "relative volume 0.21 below 1.5"}
+{"t": "2026-12-23T16:29:07+00:00", "date": "2026-12-23", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "ON", "m": 118, "reason": "stop too tight (0.07% < 0.25%): noise would stop it out"}
+{"t": "2026-12-23T16:30:07+00:00", "date": "2026-12-23", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "NOK", "m": 119, "reason": "relative volume 0.3 below 1.5"}
+{"t": "2026-12-23T16:31:06+00:00", "date": "2026-12-23", "event": "wide_dropped", "watched_before": 121, "watched_now": 121}
+{"t": "2026-12-23T16:31:07+00:00", "date": "2026-12-23", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "CSX", "m": 120, "reason": "relative volume 0.48 below 1.5"}
+{"t": "2026-12-23T16:32:07+00:00", "date": "2026-12-23", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "IREN", "m": 121, "reason": "relative volume 0.74 below 1.5"}
