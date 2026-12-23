@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T15:54:38-05:00",
+ "at": "2026-12-23T15:00:31-05:00",
  "mode": "paper",
  "exit_code": 0,
  "problem": false,
@@ -7,12 +7,12 @@
   {
    "level": "notice",
    "title": "Data",
-   "message": "433 completed daily bars per ETF through 2026-12-21 (previous session 2026-12-21); missing values in last row: 0; ETFs not fractionable: none; refused by allowlist checks: none"
+   "message": "433 completed daily bars per ETF through 2026-12-22 (previous session 2026-12-22); missing values in last row: 0; ETFs not fractionable: none; refused by allowlist checks: none"
   },
   {
    "level": "notice",
    "title": "Quotes",
-   "message": "BIL 91.27/91.28 (0.01%); EEM 56.58/56.59 (0.02%); EFA 99.00/99.01 (0.01%); GLD 329.52/329.55 (0.01%); IWM 265.44/265.45 (0.00%); QQQ 667.69/667.91 (0.03%); SPY 727.92/728.01 (0.01%); TLT 79.89/79.90 (0.01%); VNQ 96.13/96.14 (0.01%); VTI 358.80/358.93 (0.04%)"
+   "message": "BIL 91.28/91.29 (0.01%); EEM 56.68/56.69 (0.02%); EFA 99.58/99.59 (0.01%); GLD 326.99/330.60 (1.10%); IWM 266.32/266.33 (0.00%); QQQ 675.06/675.11 (0.01%); SPY 732.81/732.87 (0.01%); TLT 79.75/79.76 (0.01%); VNQ 96.74/96.75 (0.01%); VTI 361.32/361.35 (0.01%)"
   },
   {
    "level": "notice",
@@ -22,7 +22,12 @@
   {
    "level": "notice",
    "title": "Engine pass",
-   "message": "A_vti: no orders | already ran today: no second decision pass || B_90_10: no orders | already ran today: no second decision pass || C_80_20: no orders | already ran today: no second decision pass || D_70_30: no orders | already ran today: no second decision pass || A_vti_vault: no orders | already ran today: no second decision pass || B_90_10_vault: no orders | already ran today: no second decision pass || C_80_20_vault: no orders | already ran today: no second decision pass || D_70_30_vault: no orders | already ran today: no second decision pass || FOUNDER: no orders | already ran today: no second decision pass"
+   "message": "A_vti: no orders || B_90_10: no orders || C_80_20: no orders || D_70_30: no orders || A_vti_vault: no orders || B_90_10_vault: no orders || C_80_20_vault: no orders || D_70_30_vault: no orders || FOUNDER: no orders | refused VTI: ETF allocation strategy frozen (Oct 28 directive): no new ETF orders; liquidation needs the founder's approval"
+  },
+  {
+   "level": "notice",
+   "title": "Founder ETF orders frozen",
+   "message": "buy VTI"
   },
   {
    "level": "notice",
