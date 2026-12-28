@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-28",
  "account": "FOUNDER",
  "label": "PAPER TRADING (FOUNDER account) - simulated, not real money",
  "mode": "paper",
@@ -7,7 +7,7 @@
   "ORB15_V1"
  ],
  "scanned": 173,
- "eligible": 119,
+ "eligible": 120,
  "signals": 0,
  "trades": [],
  "realized_pnl": 0,
@@ -38,14 +38,12 @@
   }
  },
  "rejections": {
-  "ORB15_V1: opening range incomplete": 141,
-  "ORB15_V1: relative volume # below #": 77,
-  "ORB15_V1: opening range # outside ##": 9,
-  "ORB15_V1: breakout bar volume not confirmed": 1,
-  "MOMO_CONT_V1: relative volume # below #": 127,
-  "PULLBACK_VWAP_V1: relative volume # below #": 138,
-  "PULLBACK_VWAP_V1: stop too tight": 3,
-  "MOMO_CONT_V1: continuation breakout volume not confirmed": 3
+  "ORB15_V1: opening range incomplete": 177,
+  "ORB15_V1: opening range # outside ##": 11,
+  "ORB15_V1: relative volume # below #": 45,
+  "MOMO_CONT_V1: relative volume # below #": 55,
+  "PULLBACK_VWAP_V1: relative volume # below #": 144,
+  "PULLBACK_VWAP_V1: stop too tight": 1
  },
  "halted": null,
  "kill_switch": false,
