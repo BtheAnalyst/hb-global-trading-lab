@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "account": "FOUNDER",
  "label": "PAPER TRADING (FOUNDER account) - simulated, not real money",
  "mode": "paper",
@@ -8,7 +8,7 @@
  ],
  "scanned": 173,
  "eligible": 120,
- "signals": 0,
+ "signals": 1,
  "trades": [],
  "realized_pnl": 0,
  "settled_cash": 99.1482,
@@ -22,9 +22,24 @@
    "detail": []
   },
   "PULLBACK_VWAP_V1": {
-   "trades": 0,
-   "R": 0,
-   "detail": []
+   "trades": 1,
+   "R": -1.157,
+   "detail": [
+    {
+     "setup": "PULLBACK_VWAP_V1",
+     "symbol": "QBTS",
+     "m": 43,
+     "entry": 9.3694,
+     "exit": 9.3007,
+     "risk": 0.0594,
+     "R": -1.1568,
+     "how": "stop",
+     "mins": 1,
+     "rvol": 1.6366909123154787,
+     "stop": 9.31,
+     "exit_m": 44
+    }
+   ]
   },
   "MOMO_CONT_V1": {
    "trades": 0,
@@ -38,12 +53,12 @@
   }
  },
  "rejections": {
-  "ORB15_V1: opening range incomplete": 177,
-  "ORB15_V1: opening range # outside ##": 11,
-  "ORB15_V1: relative volume # below #": 45,
-  "MOMO_CONT_V1: relative volume # below #": 55,
-  "PULLBACK_VWAP_V1: relative volume # below #": 144,
-  "PULLBACK_VWAP_V1: stop too tight": 1
+  "ORB15_V1: relative volume # below #": 30,
+  "ORB15_V1: opening range incomplete": 82,
+  "ORB15_V1: opening range # outside ##": 15,
+  "MOMO_CONT_V1: relative volume # below #": 19,
+  "MOMO_CONT_V1: stop too wide": 1,
+  "PULLBACK_VWAP_V1: relative volume # below #": 83
  },
  "halted": null,
  "kill_switch": false,
