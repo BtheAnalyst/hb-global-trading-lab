@@ -16806,3 +16806,9 @@
 {"t": "2026-12-30T16:15:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "JLHL", "m": 104, "reason": "opening range incomplete (missing minutes)"}
 {"t": "2026-12-30T16:19:07+00:00", "date": "2026-12-30", "event": "signal", "setup": "MOMO_CONT_V1", "symbol": "S", "m": 108, "ref": 40.8, "stop": 40.58, "target": 41.24, "rvol": 1.91, "why": "up 8.3% from open, 10-bar base 40.59-40.79 above VWAP, breakout close 40.80, RVOL 1.9", "conditions": {"base_high": 40.79, "base_low": 40.59, "move": 0.0828}, "stale": false}
 {"t": "2026-12-30T16:21:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "DAL", "m": 110, "reason": "relative volume 1.27 below 1.5"}
+{"t": "2026-12-30T16:22:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "JLHL", "m": 111, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-30T16:24:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "JLHL", "m": 113, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-30T16:25:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "JLHL", "m": 114, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-30T16:26:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "JLHL", "m": 115, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-30T16:30:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "JLHL", "m": 119, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-30T16:31:06+00:00", "date": "2026-12-30", "event": "wide_dropped", "watched_before": 127, "watched_now": 127}
