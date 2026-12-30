@@ -16798,3 +16798,11 @@
 {"t": "2026-12-30T16:08:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "JLHL", "m": 97, "reason": "opening range incomplete (missing minutes)"}
 {"t": "2026-12-30T16:09:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "JLHL", "m": 98, "reason": "opening range incomplete (missing minutes)"}
 {"t": "2026-12-30T16:10:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "JLHL", "m": 99, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-30T16:11:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "JLHL", "m": 100, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-30T16:12:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "JLHL", "m": 101, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-30T16:13:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "DAL", "m": 102, "reason": "relative volume 1.23 below 1.5"}
+{"t": "2026-12-30T16:14:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "AAL", "m": 103, "reason": "relative volume 0.8 below 1.5"}
+{"t": "2026-12-30T16:14:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "LUV", "m": 103, "reason": "relative volume 0.94 below 1.5"}
+{"t": "2026-12-30T16:15:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "JLHL", "m": 104, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-30T16:19:07+00:00", "date": "2026-12-30", "event": "signal", "setup": "MOMO_CONT_V1", "symbol": "S", "m": 108, "ref": 40.8, "stop": 40.58, "target": 41.24, "rvol": 1.91, "why": "up 8.3% from open, 10-bar base 40.59-40.79 above VWAP, breakout close 40.80, RVOL 1.9", "conditions": {"base_high": 40.79, "base_low": 40.59, "move": 0.0828}, "stale": false}
+{"t": "2026-12-30T16:21:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "DAL", "m": 110, "reason": "relative volume 1.27 below 1.5"}
