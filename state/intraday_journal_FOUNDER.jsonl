@@ -16766,3 +16766,11 @@
 {"t": "2026-12-30T15:36:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "DAL", "m": 65, "reason": "relative volume 1.08 below 1.5"}
 {"t": "2026-12-30T15:37:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "OXY", "m": 66, "reason": "relative volume 0.26 below 1.5"}
 {"t": "2026-12-30T15:37:08+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "JLHL", "m": 66, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-30T15:38:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "HPE", "m": 67, "reason": "relative volume 1.17 below 1.5"}
+{"t": "2026-12-30T15:38:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "S", "m": 67, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-30T15:39:07+00:00", "date": "2026-12-30", "event": "shadow_trade", "setup": "PULLBACK_VWAP_V1", "symbol": "IONQ", "m": 51, "entry": 33.083, "exit": 32.7872, "risk": 0.263, "R": -1.1248, "how": "stop", "mins": 17, "rvol": 1.6503270860792427, "stop": 32.82, "exit_m": 68}
+{"t": "2026-12-30T15:39:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "VZ", "m": 68, "reason": "relative volume 0.35 below 1.5"}
+{"t": "2026-12-30T15:39:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "CYPH", "m": 68, "reason": "relative volume 0.09 below 1.5"}
+{"t": "2026-12-30T15:42:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "DVN", "m": 71, "reason": "relative volume 0.48 below 1.5"}
+{"t": "2026-12-30T15:42:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "JLHL", "m": 71, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-30T15:44:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "JLHL", "m": 73, "reason": "opening range incomplete (missing minutes)"}
