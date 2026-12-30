@@ -16827,3 +16827,6 @@
 {"t": "2026-12-30T17:41:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "RBLX", "m": 190, "reason": "relative volume 0.54 below 1.5"}
 {"t": "2026-12-30T17:44:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "DVN", "m": 193, "reason": "relative volume 0.57 below 1.5"}
 {"t": "2026-12-30T17:45:06+00:00", "date": "2026-12-30", "event": "shadow_trade", "setup": "MOMO_CONT_V1", "symbol": "S", "m": 108, "entry": 40.8508, "exit": 40.5394, "risk": 0.2708, "R": -1.1498, "how": "stop", "mins": 86, "rvol": 1.914678748504618, "stop": 40.580000000000005, "exit_m": 194}
+{"t": "2026-12-30T17:54:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "JD", "m": 203, "reason": "relative volume 0.86 below 1.5"}
+{"t": "2026-12-30T17:59:07+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "IONQ", "m": 208, "reason": "continuation breakout volume not confirmed"}
+{"t": "2026-12-30T18:01:06+00:00", "date": "2026-12-30", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "APA", "m": 210, "reason": "relative volume 1.1 below 1.5"}
