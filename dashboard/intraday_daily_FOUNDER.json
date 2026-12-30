@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "account": "FOUNDER",
  "label": "PAPER TRADING (FOUNDER account) - simulated, not real money",
  "mode": "paper",
@@ -8,7 +8,7 @@
  ],
  "scanned": 173,
  "eligible": 120,
- "signals": 1,
+ "signals": 5,
  "trades": [],
  "realized_pnl": 0,
  "settled_cash": 99.1482,
@@ -22,29 +22,72 @@
    "detail": []
   },
   "PULLBACK_VWAP_V1": {
-   "trades": 1,
-   "R": -1.157,
+   "trades": 3,
+   "R": 2.875,
    "detail": [
     {
      "setup": "PULLBACK_VWAP_V1",
-     "symbol": "QBTS",
-     "m": 43,
-     "entry": 9.3694,
-     "exit": 9.3007,
-     "risk": 0.0594,
-     "R": -1.1568,
-     "how": "stop",
-     "mins": 1,
-     "rvol": 1.6366909123154787,
-     "stop": 9.31,
+     "symbol": "S",
+     "m": 37,
+     "entry": 39.4794,
+     "exit": 39.8983,
+     "risk": 0.2094,
+     "R": 2.0,
+     "how": "target",
+     "mins": 7,
+     "rvol": 2.1593850419003213,
+     "stop": 39.27,
      "exit_m": 44
+    },
+    {
+     "setup": "PULLBACK_VWAP_V1",
+     "symbol": "IONQ",
+     "m": 51,
+     "entry": 33.083,
+     "exit": 32.7872,
+     "risk": 0.263,
+     "R": -1.1248,
+     "how": "stop",
+     "mins": 17,
+     "rvol": 1.6503270860792427,
+     "stop": 32.82,
+     "exit_m": 68
+    },
+    {
+     "setup": "PULLBACK_VWAP_V1",
+     "symbol": "IONQ",
+     "m": 89,
+     "entry": 33.1882,
+     "exit": 33.8645,
+     "risk": 0.3382,
+     "R": 2.0,
+     "how": "target",
+     "mins": 56,
+     "rvol": 1.911953895318834,
+     "stop": 32.85,
+     "exit_m": 145
     }
    ]
   },
   "MOMO_CONT_V1": {
-   "trades": 0,
-   "R": 0,
-   "detail": []
+   "trades": 1,
+   "R": -1.15,
+   "detail": [
+    {
+     "setup": "MOMO_CONT_V1",
+     "symbol": "S",
+     "m": 108,
+     "entry": 40.8508,
+     "exit": 40.5394,
+     "risk": 0.2708,
+     "R": -1.1498,
+     "how": "stop",
+     "mins": 86,
+     "rvol": 1.914678748504618,
+     "stop": 40.580000000000005,
+     "exit_m": 194
+    }
+   ]
   },
   "GAPGO_PB_V1": {
    "trades": 0,
@@ -53,12 +96,12 @@
   }
  },
  "rejections": {
-  "ORB15_V1: relative volume # below #": 30,
-  "ORB15_V1: opening range incomplete": 82,
-  "ORB15_V1: opening range # outside ##": 15,
-  "MOMO_CONT_V1: relative volume # below #": 19,
-  "MOMO_CONT_V1: stop too wide": 1,
-  "PULLBACK_VWAP_V1: relative volume # below #": 83
+  "ORB15_V1: opening range incomplete": 166,
+  "ORB15_V1: relative volume # below #": 19,
+  "ORB15_V1: opening range # outside ##": 8,
+  "PULLBACK_VWAP_V1: relative volume # below #": 31,
+  "MOMO_CONT_V1: relative volume # below #": 9,
+  "MOMO_CONT_V1: continuation breakout volume not confirmed": 14
  },
  "halted": null,
  "kill_switch": false,
