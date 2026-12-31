@@ -16999,3 +16999,8 @@
 {"t": "2026-12-31T16:18:07+00:00", "date": "2026-12-31", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "BBVA", "m": 107, "reason": "opening range incomplete (missing minutes)"}
 {"t": "2026-12-31T16:22:07+00:00", "date": "2026-12-31", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "BBVA", "m": 111, "reason": "opening range incomplete (missing minutes)"}
 {"t": "2026-12-31T16:30:07+00:00", "date": "2026-12-31", "event": "candidate_rejected", "setup": "ORB15_V1", "symbol": "BBVA", "m": 119, "reason": "opening range incomplete (missing minutes)"}
+{"t": "2026-12-31T16:31:06+00:00", "date": "2026-12-31", "event": "wide_dropped", "watched_before": 123, "watched_now": 123}
+{"t": "2026-12-31T16:32:07+00:00", "date": "2026-12-31", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "HRL", "m": 121, "reason": "relative volume 0.29 below 1.5"}
+{"t": "2026-12-31T16:32:07+00:00", "date": "2026-12-31", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "HBM", "m": 121, "reason": "relative volume 0.3 below 1.5"}
+{"t": "2026-12-31T16:33:07+00:00", "date": "2026-12-31", "event": "candidate_rejected", "setup": "MOMO_CONT_V1", "symbol": "IE", "m": 122, "reason": "relative volume 0.15 below 1.5"}
+{"t": "2026-12-31T16:40:07+00:00", "date": "2026-12-31", "event": "candidate_rejected", "setup": "PULLBACK_VWAP_V1", "symbol": "HBM", "m": 129, "reason": "relative volume 0.3 below 1.5"}
