@@ -1,17 +1,17 @@
 {
  "marks": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "px": {
-   "BIL": 91.35,
-   "EEM": 56.73,
-   "EFA": 99.9,
-   "GLD": 324.24,
-   "IWM": 266.58,
-   "QQQ": 674.72,
-   "SPY": 736.27,
-   "TLT": 79.45,
-   "VNQ": 97.44,
-   "VTI": 362.76
+   "BIL": 91.37,
+   "EEM": 56.37,
+   "EFA": 99.51,
+   "GLD": 322.23,
+   "IWM": 262.45,
+   "QQQ": 669.63,
+   "SPY": 729.61,
+   "TLT": 79.17,
+   "VNQ": 96.1,
+   "VTI": 359.52
   }
  },
  "portfolios": {
@@ -5484,6 +5484,114 @@
   },
   {
    "date": "2026-12-29",
+   "portfolio": "FOUNDER",
+   "wealth": 299.32,
+   "contributed": 300.0,
+   "trading": 299.27,
+   "vault": 0.05,
+   "realized": 0.17,
+   "unrealized": 0,
+   "net_gain": -0.68,
+   "return_pct": -0.0039
+  },
+  {
+   "date": "2026-12-30",
+   "portfolio": "A_vti",
+   "wealth": 290.48,
+   "contributed": 300.0,
+   "trading": 290.48,
+   "vault": 0.0,
+   "realized": 0.0,
+   "unrealized": -9.52,
+   "net_gain": -9.52,
+   "return_pct": -0.051
+  },
+  {
+   "date": "2026-12-30",
+   "portfolio": "A_vti_vault",
+   "wealth": 290.48,
+   "contributed": 300.0,
+   "trading": 290.48,
+   "vault": 0.0,
+   "realized": 0.0,
+   "unrealized": -9.52,
+   "net_gain": -9.52,
+   "return_pct": -0.051
+  },
+  {
+   "date": "2026-12-30",
+   "portfolio": "B_90_10",
+   "wealth": 290.44,
+   "contributed": 300.0,
+   "trading": 290.44,
+   "vault": 0.0,
+   "realized": -1.05,
+   "unrealized": -8.51,
+   "net_gain": -9.56,
+   "return_pct": -0.0524
+  },
+  {
+   "date": "2026-12-30",
+   "portfolio": "B_90_10_vault",
+   "wealth": 290.44,
+   "contributed": 300.0,
+   "trading": 290.44,
+   "vault": 0.0,
+   "realized": -1.05,
+   "unrealized": -8.51,
+   "net_gain": -9.56,
+   "return_pct": -0.0524
+  },
+  {
+   "date": "2026-12-30",
+   "portfolio": "C_80_20",
+   "wealth": 290.41,
+   "contributed": 300.0,
+   "trading": 290.41,
+   "vault": 0.0,
+   "realized": -2.1,
+   "unrealized": -7.5,
+   "net_gain": -9.59,
+   "return_pct": -0.0537
+  },
+  {
+   "date": "2026-12-30",
+   "portfolio": "C_80_20_vault",
+   "wealth": 290.41,
+   "contributed": 300.0,
+   "trading": 290.41,
+   "vault": 0.0,
+   "realized": -2.1,
+   "unrealized": -7.5,
+   "net_gain": -9.59,
+   "return_pct": -0.0537
+  },
+  {
+   "date": "2026-12-30",
+   "portfolio": "D_70_30",
+   "wealth": 290.37,
+   "contributed": 300.0,
+   "trading": 290.37,
+   "vault": 0.0,
+   "realized": -3.14,
+   "unrealized": -6.49,
+   "net_gain": -9.63,
+   "return_pct": -0.0551
+  },
+  {
+   "date": "2026-12-30",
+   "portfolio": "D_70_30_vault",
+   "wealth": 290.37,
+   "contributed": 300.0,
+   "trading": 290.37,
+   "vault": 0.0,
+   "realized": -3.14,
+   "unrealized": -6.49,
+   "net_gain": -9.63,
+   "return_pct": -0.0551
+  },
+  {
+   "date": "2026-12-30",
    "portfolio": "FOUNDER",
    "wealth": 299.32,
    "contributed": 300.0,
